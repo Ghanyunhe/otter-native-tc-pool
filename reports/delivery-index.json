@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "mode": "direct_execution",
+  "recorded_utc": "2026-11-29T14:49:09.662945+00:00",
+  "canonical_records": 88,
+  "canonical_errors": 0,
+  "canonical_reserved": 0,
+  "evidence_sha256": {
+    "README.md": "264553c0716b734b753a5f445d16be310959a207bd882848e465b7c9facbb375",
+    "repro.sh": "981918fb214dcaef754320ecfdbbb1f162c17de417eba1212b202a1816b06276",
+    "reports/final.json": "315bf0bb26248dda4cf75d3b8f7bad062d35c7674e793035b504fcf5a83a2d80",
+    "reports/final.md": "72cbc0192e852d12ba60c57592715d3105b4d4baccc86d8d6c7f6093d3128442",
+    "reports/pool.json": "34fdeefabbe68f5ec4c1080fd2cafe76d473ef6045bf52c27d01be23235d1aca",
+    "reports/pool.md": "b6ef3762a66e723e3189c378886d8959ace03703f1dd6c581d66bcd98d115cb3",
+    "reports/ic-results.json": "f1e2117e83fe8904fbc6fe0a47708e801baef10112efc2e7f2c1c099e8e71f7e",
+    "reports/final-review.json": "3c9cefea444a8ffb109f1b071f9c20dc98c80367275984689a3b65aef0178a09",
+    "reports/final-verification.log": "99a3546a9ad4af8a2bd2d1c1f8aa5ca21a147680c84ae8d429f54816d8920aa7",
+    "reports/final-report-verification.log": "40d64c9adeff4fdb55f78ccd4d9ce206efaa42b138916429cd14ed01c45b9464",
+    "reports/direct-cpu-tests.log": "c2b963736464e6f97f3d102a323f40fa31e6e9ad66a50f6574a2b97bbda70cc6",
+    "reports/static-checks.txt": "671a8866b8b0de531b739f32244555655bccb7568b2683fe6093466040878f42",
+    "reports/artifact-reconciliation.json": "f7da34cacf7697bc7ff1faaa9a0d7f27e4b58c6c6b112be353b4d3f80a1b216d",
+    "reports/final-ledger-reconciliation.json": "688bb4728ffa44b797cc1a008279e9db0ee00ac0f8a47bff201bf5d3f51b4146",
+    "reports/reproduce-direct.md": "121dace25ad6bd69c0685b9b0073fa704844c641216780c2d941536010e5ee43",
+    "reports/performance.html": "45660dfc348e30d399afdc0be791434db039395a6f2c5b1593595149e4661dea",
+    "reports/direct-progress.json": "cfeb01019a9bf878d3a73dbc4a395927a41dec674bab7fbaa08d3b86828b7d6e"
+  }
+}

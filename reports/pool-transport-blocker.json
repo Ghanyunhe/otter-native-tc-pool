@@ -1,0 +1,77 @@
+{
+  "status": "workflow_transport_blocked",
+  "run_id": "e9ee74bf-8e5a-4266-a249-6fb4d38d8fe6",
+  "plan_revision": 3,
+  "max_plan_revisions": 3,
+  "actual_error": "{\"error\": \"task exceeds content limit\"}",
+  "drive_exit_code": 1,
+  "failure_diagnosis_bytes": 7340422,
+  "task_content_limit_bytes": 4194304,
+  "cause": "engine.make_request embeds failure_diagnosis including full verification scope snapshots; this field alone exceeds v4_transport.task_file limit. The failed drive transaction rolled back; no second delegate was issued.",
+  "task_states": [
+    {
+      "id": "diagnose_entry",
+      "status": "accepted",
+      "attempts": 1,
+      "total_attempts": 1
+    },
+    {
+      "id": "diagnose_probe",
+      "status": "accepted",
+      "attempts": 1,
+      "total_attempts": 1
+    },
+    {
+      "id": "diagnose_measure",
+      "status": "accepted",
+      "attempts": 1,
+      "total_attempts": 1
+    },
+    {
+      "id": "tensorcore_delivery",
+      "status": "accepted",
+      "attempts": 1,
+      "total_attempts": 1
+    },
+    {
+      "id": "pool",
+      "status": "pending",
+      "attempts": 1,
+      "total_attempts": 1
+    },
+    {
+      "id": "validate",
+      "status": "pending",
+      "attempts": 0,
+      "total_attempts": 0
+    }
+  ],
+  "pending_external_calls": [],
+  "unconsumed_events": [],
+  "evidence_sha256": {
+    "workflow/evidence/pool-attempt1-result-event.json": "0bc8d8a932fb6ce970e4cdfd5d070a85d6e2542df2b3a1d71e17612f656d1de7",
+    "workflow/evidence/pool-screen-supervisor-verification.json": "4f72d2083a90592f7553c82fbb1bcafb5eff94ecc28e7835d9a6f98c4c21c67a",
+    "workflow/evidence/pool-attempt1-diagnosis.json": "9dd683a93fbf7c5c0faf401ce2c9256a86ea688a2b58ab51dc13eeb22e6aeb36",
+    "workflow/evidence/pool-retry-decision.json": "06922b438305faf6ed42a0ec82a9df921337250753eca7311bfd9cf2c6d3818e",
+    "workflow/evidence/pool-retry-drive.stderr": "3556eb1d6080583d82eb7e85122c5b27c69ab23c7461d54fabd56cc4e6f95cac",
+    "reports/pool-recovery-brief.md": "a248fab0aed89b65d403ca81755aa198c4f3d675596307fe0b1575f1505cef8c"
+  },
+  "screen_validation": {
+    "step_id": "6188f4aa-9f37-4fa4-b08b-4ece126fa1ff",
+    "returncode": 0,
+    "scope_consistent": true,
+    "windows": 18,
+    "canonical_records": 74,
+    "unresolved_records": 0
+  },
+  "project_complete": false,
+  "pool_implemented": false,
+  "new_gpu_runs_this_resume": 0,
+  "recovery_constraints": [
+    "Do not edit state JSON or pinned runtime; do not erase failed evidence or bypass v4-start/ack.",
+    "Repeated drive cannot resolve deterministic oversized task content.",
+    "Old pool attempt is archived; current pool is pending with no request ID. diagnose and repair require a terminal/reviewing task, so those documented commands cannot repair this checkpoint.",
+    "budget-revise exists, but increasing plan revision allowance alone does not remove oversized evidence or create a diagnosable terminal task.",
+    "Any runtime fix must retain complete historical evidence, ownership, ledger, task counters and scientific acceptance, undergo independent review, and use an explicit validated migration procedure."
+  ]
+}

@@ -1,0 +1,91 @@
+test_held_with_clean_terminal_is_not_active (test_audit_ledger.LedgerAuditTests.test_held_with_clean_terminal_is_not_active) ... ok
+test_missing_and_mismatched_terminal_are_reported (test_audit_ledger.LedgerAuditTests.test_missing_and_mismatched_terminal_are_reported) ... ok
+test_metrics_broadcast_and_worst_row (test_diagnostic_checks.DiagnosticTests.test_metrics_broadcast_and_worst_row) ... ok
+test_nonfinite_metrics_are_not_success (test_diagnostic_checks.DiagnosticTests.test_nonfinite_metrics_are_not_success) ... ok
+test_profile_rejects_overlap_and_missing_timestamps (test_diagnostic_checks.DiagnosticTests.test_profile_rejects_overlap_and_missing_timestamps) ... ok
+test_real_measurement_contract (test_diagnostic_checks.DiagnosticTests.test_real_measurement_contract) ... ok
+test_rejects_incomplete_or_failed_evidence (test_diagnostic_checks.DiagnosticTests.test_rejects_incomplete_or_failed_evidence) ... ok
+test_preserves_rng_and_method_identity (test_dispatch_instrumentation.DispatchTests.test_preserves_rng_and_method_identity) ... ok
+test_queued_send_order (test_dispatch_instrumentation.DispatchTests.test_queued_send_order) ... ok
+test_archived_float32_labels_are_preserved_with_original_alignment_bound (test_evaluate_results.EvaluateResultsTests.test_archived_float32_labels_are_preserved_with_original_alignment_bound) ... ok
+test_missing_or_falsified_evidence_is_rejected (test_evaluate_results.EvaluateResultsTests.test_missing_or_falsified_evidence_is_rejected) ... ok
+test_one_sided_book_is_reported_not_silently_dropped (test_evaluate_results.EvaluateResultsTests.test_one_sided_book_is_reported_not_silently_dropped) ... ok
+test_original_definitions_and_independent_noise (test_evaluate_results.EvaluateResultsTests.test_original_definitions_and_independent_noise) ... ok
+test_same_seed_repeat_cannot_be_called_seed_noise (test_evaluate_results.EvaluateResultsTests.test_same_seed_repeat_cannot_be_called_seed_noise) ... ok
+test_streaming_boundaries_and_malformed_arrays (test_evaluate_results.EvaluateResultsTests.test_streaming_boundaries_and_malformed_arrays) ... ok
+test_files_and_sources_are_bound_to_explicit_roles (test_evaluator_binding.RoleBindingTests.test_files_and_sources_are_bound_to_explicit_roles) ... ok
+test_final_gate_rejects_role_inversion_and_binding_corruption (test_evaluator_binding.RoleBindingTests.test_final_gate_rejects_role_inversion_and_binding_corruption) ... ok
+test_same_seed_cli_inversion_changes_role_binding_despite_same_union (test_evaluator_binding.RoleBindingTests.test_same_seed_cli_inversion_changes_role_binding_despite_same_union) ... ok
+test_admit_release_reuse_preserves_other_rows_and_addresses (test_fixed_pool.FixedSlotsTests.test_admit_release_reuse_preserves_other_rows_and_addresses) ... ok
+test_all_layout_checks_precede_first_copy (test_fixed_pool.FixedSlotsTests.test_all_layout_checks_precede_first_copy) ... ok
+test_every_eight_slot_occupancy_has_an_exact_order_independent_cover (test_fixed_pool.FixedSlotsTests.test_every_eight_slot_occupancy_has_an_exact_order_independent_cover) ... ok
+test_generation_duplicate_and_exhaustion_rejections_are_nonmutating (test_fixed_pool.FixedSlotsTests.test_generation_duplicate_and_exhaustion_rejections_are_nonmutating) ... ok
+test_retired_session_cannot_rebind_foreign_reused_slot (test_fixed_pool.FixedSlotsTests.test_retired_session_cannot_rebind_foreign_reused_slot) ... ok
+test_same_session_cannot_be_owned_by_two_paths (test_fixed_pool.FixedSlotsTests.test_same_session_cannot_be_owned_by_two_paths) ... ok
+test_slot_ownership_rejects_other_thread (test_fixed_pool.FixedSlotsTests.test_slot_ownership_rejects_other_thread) ... ok
+test_duplicate_session_is_rejected_before_admission (test_fixed_pool.PoolSchedulerTests.test_duplicate_session_is_rejected_before_admission) ... ok
+test_exhausted_capacity_and_wrong_stream_fail_before_mutation (test_fixed_pool.PoolSchedulerTests.test_exhausted_capacity_and_wrong_stream_fail_before_mutation) ... ok
+test_last_path_detaches_once_and_does_not_mutate_retired_pool_rows (test_fixed_pool.PoolSchedulerTests.test_last_path_detaches_once_and_does_not_mutate_retired_pool_rows) ... ok
+test_nonready_holes_leave_every_tensor_and_length_untouched (test_fixed_pool.PoolSchedulerTests.test_nonready_holes_leave_every_tensor_and_length_untouched) ... ok
+test_refresh_replaces_the_bound_session_not_the_new_session (test_fixed_pool.PoolSchedulerTests.test_refresh_replaces_the_bound_session_not_the_new_session) ... ok
+test_reordering_never_relocates_or_recopies_live_slots (test_fixed_pool.PoolSchedulerTests.test_reordering_never_relocates_or_recopies_live_slots) ... ok
+test_replacing_session_without_new_generation_fails_closed (test_fixed_pool.PoolSchedulerTests.test_replacing_session_without_new_generation_fails_closed) ... ok
+test_replay_error_poisoning_and_cleanup (test_fixed_pool.PoolSchedulerTests.test_replay_error_poisoning_and_cleanup) ... ok
+test_retired_ready_session_is_rejected_before_any_binding_mutation (test_fixed_pool.PoolSchedulerTests.test_retired_ready_session_is_rejected_before_any_binding_mutation) ... ok
+test_scheduler_rejects_other_thread_before_execution (test_fixed_pool.PoolSchedulerTests.test_scheduler_rejects_other_thread_before_execution) ... ok
+test_guard_binding (test_launch_diagnosis.EntryTests.test_guard_binding) ... ok
+test_guard_cpu_failures_and_budget (test_launch_diagnosis.EntryTests.test_guard_cpu_failures_and_budget) ... ok
+test_idle_rejects_busy (test_launch_diagnosis.EntryTests.test_idle_rejects_busy) ... ok
+test_preflight_failures (test_launch_diagnosis.EntryTests.test_preflight_failures) ... ok
+test_tracking_fails_closed (test_launch_diagnosis.EntryTests.test_tracking_fails_closed) ... ok
+test_active_capacity_is_required_but_inactive_capacity_is_not_consumed (test_masked_pool.GraphValidationTests.test_active_capacity_is_required_but_inactive_capacity_is_not_consumed) ... ok
+test_invalid_masks_and_tokens_reject_before_graph_or_input_mutation (test_masked_pool.GraphValidationTests.test_invalid_masks_and_tokens_reject_before_graph_or_input_mutation) ... ok
+test_duplicate_session_is_rejected_before_admission (test_masked_pool.MaskedLifecycleTests.test_duplicate_session_is_rejected_before_admission) ... ok
+test_exhausted_capacity_and_wrong_stream_fail_before_mutation (test_masked_pool.MaskedLifecycleTests.test_exhausted_capacity_and_wrong_stream_fail_before_mutation) ... ok
+test_invalid_ready_layout_does_not_release_other_binding (test_masked_pool.MaskedLifecycleTests.test_invalid_ready_layout_does_not_release_other_binding) ... ok
+test_last_path_detaches_once_and_does_not_mutate_retired_pool_rows (test_masked_pool.MaskedLifecycleTests.test_last_path_detaches_once_and_does_not_mutate_retired_pool_rows) ... ok
+test_nonready_holes_leave_every_tensor_and_length_untouched (test_masked_pool.MaskedLifecycleTests.test_nonready_holes_leave_every_tensor_and_length_untouched) ... ok
+test_refresh_replaces_the_bound_session_not_the_new_session (test_masked_pool.MaskedLifecycleTests.test_refresh_replaces_the_bound_session_not_the_new_session) ... ok
+test_reordering_never_relocates_or_recopies_live_slots (test_masked_pool.MaskedLifecycleTests.test_reordering_never_relocates_or_recopies_live_slots) ... ok
+test_replacing_session_without_new_generation_fails_closed (test_masked_pool.MaskedLifecycleTests.test_replacing_session_without_new_generation_fails_closed) ... ok
+test_replay_error_poisoning_and_cleanup (test_masked_pool.MaskedLifecycleTests.test_replay_error_poisoning_and_cleanup) ... ok
+test_retired_ready_session_is_rejected_before_any_binding_mutation (test_masked_pool.MaskedLifecycleTests.test_retired_ready_session_is_rejected_before_any_binding_mutation) ... ok
+test_reused_tile_updates_masks_and_routes_only_current_outputs (test_masked_pool.MaskedLifecycleTests.test_reused_tile_updates_masks_and_routes_only_current_outputs) ... ok
+test_scheduler_rejects_other_thread_before_execution (test_masked_pool.MaskedLifecycleTests.test_scheduler_rejects_other_thread_before_execution) ... ok
+test_exhaustive_coverage_and_optimality (test_masked_pool.PlannerTests.test_exhaustive_coverage_and_optimality) ... ok
+test_holes_and_ties (test_masked_pool.PlannerTests.test_holes_and_ties) ... ok
+test_invalid_inputs (test_masked_pool.PlannerTests.test_invalid_inputs) ... ok
+test_statistics_expose_padding (test_masked_pool.PlannerTests.test_statistics_expose_padding) ... ok
+test_generated_source_matches_frozen_transformation (test_masked_pool.SourceTests.test_generated_source_matches_frozen_transformation) ... ok
+test_admission_enforces_capacity_and_case_limit (test_pool_driver.PoolDriverTests.test_admission_enforces_capacity_and_case_limit) ... ok
+test_config_and_driver_routing (test_pool_driver.PoolDriverTests.test_config_and_driver_routing) ... ok
+test_execute_records_actual_events_and_seed_offset (test_pool_driver.PoolDriverTests.test_execute_records_actual_events_and_seed_offset) ... ok
+test_execute_restores_seed_and_arguments_on_failure (test_pool_driver.PoolDriverTests.test_execute_restores_seed_and_arguments_on_failure) ... ok
+test_refresh_discards_borrowed_cache_without_mutating_arguments (test_pool_driver.PoolDriverTests.test_refresh_discards_borrowed_cache_without_mutating_arguments) ... ok
+test_refresh_rejects_unexpected_arity_before_calling_model (test_pool_driver.PoolDriverTests.test_refresh_rejects_unexpected_arity_before_calling_model) ... ok
+test_refresh_without_prior_cache_explicitly_requests_fresh_state (test_pool_driver.PoolDriverTests.test_refresh_without_prior_cache_explicitly_requests_fresh_state) ... ok
+test_summary_cannot_hide_missing_path_or_horizon (test_pool_driver.PoolDriverTests.test_summary_cannot_hide_missing_path_or_horizon) ... ok
+test_validation_rejects_changed_seeds_timing_and_task (test_pool_driver.PoolDriverTests.test_validation_rejects_changed_seeds_timing_and_task) ... ok
+test_workload_identity_matches_corrected_baseline (test_pool_driver.PoolDriverTests.test_workload_identity_matches_corrected_baseline) ... ok
+test_bounded_protocol (test_probe.ProbeTests.test_bounded_protocol) ... ok
+test_full_task_is_not_short_probe (test_probe.ProbeTests.test_full_task_is_not_short_probe) ... ok
+test_incomplete_measurement_rejected (test_probe.ProbeTests.test_incomplete_measurement_rejected) ... ok
+test_intervals_are_not_added (test_probe.ProbeTests.test_intervals_are_not_added) ... ok
+test_manifest_tamper (test_probe.ProbeTests.test_manifest_tamper) ... ok
+test_no_gpu_before_live_guard (test_probe.ProbeTests.test_no_gpu_before_live_guard) ... ok
+test_observer_requires_real_success (test_probe.ProbeTests.test_observer_requires_real_success) ... ok
+test_payload_interface_and_local_tracking (test_probe.ProbeTests.test_payload_interface_and_local_tracking) ... ok
+test_corrupt_screen_is_rejected (test_tensorcore_evidence.TensorCoreEvidenceTests.test_corrupt_screen_is_rejected) ... ok
+test_real_screen (test_tensorcore_evidence.TensorCoreEvidenceTests.test_real_screen) ... ok
+test_projection_and_fallback (test_tensorcore_linear.ProjectionTests.test_projection_and_fallback) ... ok
+test_restores_on_error (test_tensorcore_linear.ProjectionTests.test_restores_on_error) ... ok
+test_triton_keeps_b1_and_rejects_cpu_before_kernel_import (test_tensorcore_linear.ProjectionTests.test_triton_keeps_b1_and_rejects_cpu_before_kernel_import) ... ok
+
+----------------------------------------------------------------------
+Ran 82 tests in 1.065s
+
+OK
+{"status": "complete_smoke_evaluation", "output": "/tmp/tmpn12jpuqc/report.json", "stock_days": 3, "horizons": [300000, 1800000]}
+{"status": "complete_smoke_evaluation", "output": "/tmp/tmpad1q4ck7/report.json", "stock_days": 3, "horizons": [300000, 1800000]}
+{"status": "complete_smoke_evaluation", "output": "/tmp/tmpz2l_8fu3/report.json", "stock_days": 3, "horizons": [300000, 1800000]}
+{"status": "complete_smoke_evaluation", "output": "/tmp/tmpz2l_8fu3/reversed.json", "stock_days": 3, "horizons": [300000, 1800000]}

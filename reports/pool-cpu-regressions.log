@@ -1,0 +1,22 @@
+test_admit_release_reuse_preserves_other_rows_and_addresses (test_fixed_pool.FixedSlotsTests.test_admit_release_reuse_preserves_other_rows_and_addresses) ... ok
+test_all_layout_checks_precede_first_copy (test_fixed_pool.FixedSlotsTests.test_all_layout_checks_precede_first_copy) ... ok
+test_every_eight_slot_occupancy_has_an_exact_order_independent_cover (test_fixed_pool.FixedSlotsTests.test_every_eight_slot_occupancy_has_an_exact_order_independent_cover) ... ok
+test_generation_duplicate_and_exhaustion_rejections_are_nonmutating (test_fixed_pool.FixedSlotsTests.test_generation_duplicate_and_exhaustion_rejections_are_nonmutating) ... ok
+test_retired_session_cannot_rebind_foreign_reused_slot (test_fixed_pool.FixedSlotsTests.test_retired_session_cannot_rebind_foreign_reused_slot) ... ok
+test_same_session_cannot_be_owned_by_two_paths (test_fixed_pool.FixedSlotsTests.test_same_session_cannot_be_owned_by_two_paths) ... ok
+test_slot_ownership_rejects_other_thread (test_fixed_pool.FixedSlotsTests.test_slot_ownership_rejects_other_thread) ... ok
+test_duplicate_session_is_rejected_before_admission (test_fixed_pool.PoolSchedulerTests.test_duplicate_session_is_rejected_before_admission) ... ok
+test_exhausted_capacity_and_wrong_stream_fail_before_mutation (test_fixed_pool.PoolSchedulerTests.test_exhausted_capacity_and_wrong_stream_fail_before_mutation) ... ok
+test_last_path_detaches_once_and_does_not_mutate_retired_pool_rows (test_fixed_pool.PoolSchedulerTests.test_last_path_detaches_once_and_does_not_mutate_retired_pool_rows) ... ok
+test_nonready_holes_leave_every_tensor_and_length_untouched (test_fixed_pool.PoolSchedulerTests.test_nonready_holes_leave_every_tensor_and_length_untouched) ... ok
+test_refresh_replaces_the_bound_session_not_the_new_session (test_fixed_pool.PoolSchedulerTests.test_refresh_replaces_the_bound_session_not_the_new_session) ... ok
+test_reordering_never_relocates_or_recopies_live_slots (test_fixed_pool.PoolSchedulerTests.test_reordering_never_relocates_or_recopies_live_slots) ... ok
+test_replacing_session_without_new_generation_fails_closed (test_fixed_pool.PoolSchedulerTests.test_replacing_session_without_new_generation_fails_closed) ... ok
+test_replay_error_poisoning_and_cleanup (test_fixed_pool.PoolSchedulerTests.test_replay_error_poisoning_and_cleanup) ... ok
+test_retired_ready_session_is_rejected_before_any_binding_mutation (test_fixed_pool.PoolSchedulerTests.test_retired_ready_session_is_rejected_before_any_binding_mutation) ... ok
+test_scheduler_rejects_other_thread_before_execution (test_fixed_pool.PoolSchedulerTests.test_scheduler_rejects_other_thread_before_execution) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.028s
+
+OK

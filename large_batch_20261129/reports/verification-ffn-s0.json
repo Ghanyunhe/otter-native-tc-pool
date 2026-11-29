@@ -1,0 +1,567 @@
+{
+  "status": "verified_available_evidence",
+  "primitives": {
+    "cases": 51,
+    "accepted": 51,
+    "timings": [
+      {
+        "batch": 16,
+        "operation": "head",
+        "variant": "m16n256",
+        "lengths": null,
+        "baseline_ms": 0.05787324905395508,
+        "candidate_ms": 0.05870474874973297,
+        "latency_ratio": 1.0143676000461403
+      },
+      {
+        "batch": 16,
+        "operation": "head",
+        "variant": "m32n256",
+        "lengths": null,
+        "baseline_ms": 0.0562562495470047,
+        "candidate_ms": 0.05718649923801422,
+        "latency_ratio": 1.0165359350916605
+      },
+      {
+        "batch": 16,
+        "operation": "head",
+        "variant": "m64n128",
+        "lengths": null,
+        "baseline_ms": 0.056182000786066055,
+        "candidate_ms": 0.06648924946784973,
+        "latency_ratio": 1.1834617588831051
+      },
+      {
+        "batch": 16,
+        "operation": "out",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.014179499819874763,
+        "candidate_ms": 0.009842249564826488,
+        "latency_ratio": 0.694118247459692
+      },
+      {
+        "batch": 16,
+        "operation": "out",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.014177749864757061,
+        "candidate_ms": 0.011794749647378922,
+        "latency_ratio": 0.8319197164493795
+      },
+      {
+        "batch": 16,
+        "operation": "out",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.014191250316798687,
+        "candidate_ms": 0.0119439996778965,
+        "latency_ratio": 0.8416453385899312
+      },
+      {
+        "batch": 16,
+        "operation": "out",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.014160750433802605,
+        "candidate_ms": 0.01303625013679266,
+        "latency_ratio": 0.9205903456694151
+      },
+      {
+        "batch": 16,
+        "operation": "w2",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.023762749508023262,
+        "candidate_ms": 0.0146289998665452,
+        "latency_ratio": 0.6156274071569816
+      },
+      {
+        "batch": 16,
+        "operation": "w2",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.023770000785589218,
+        "candidate_ms": 0.019038749858736992,
+        "latency_ratio": 0.8009570563531243
+      },
+      {
+        "batch": 16,
+        "operation": "w2",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.023755500093102455,
+        "candidate_ms": 0.017779000103473663,
+        "latency_ratio": 0.7484161576811383
+      },
+      {
+        "batch": 16,
+        "operation": "w2",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.02378625050187111,
+        "candidate_ms": 0.02225624956190586,
+        "latency_ratio": 0.9356770862290846
+      },
+      {
+        "batch": 16,
+        "operation": "ffn",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.035891998559236526,
+        "candidate_ms": 0.01266624964773655,
+        "latency_ratio": 0.3528989790532851
+      },
+      {
+        "batch": 16,
+        "operation": "ffn",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.03588449954986572,
+        "candidate_ms": 0.014417500235140324,
+        "latency_ratio": 0.40177515127682123
+      },
+      {
+        "batch": 16,
+        "operation": "ffn",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.0358704999089241,
+        "candidate_ms": 0.014546249993145466,
+        "latency_ratio": 0.4055212508908066
+      },
+      {
+        "batch": 16,
+        "operation": "ffn",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.035882748663425446,
+        "candidate_ms": 0.020786000415682793,
+        "latency_ratio": 0.5792755903582587
+      },
+      {
+        "batch": 16,
+        "operation": "attention",
+        "variant": "native64",
+        "lengths": "long",
+        "baseline_ms": 0.019480250775814056,
+        "candidate_ms": 0.018010249361395836,
+        "latency_ratio": 0.9245388865197095
+      },
+      {
+        "batch": 16,
+        "operation": "attention",
+        "variant": "native64",
+        "lengths": "mixed",
+        "baseline_ms": 0.022958999499678612,
+        "candidate_ms": 0.021797500550746918,
+        "latency_ratio": 0.9494098621785347
+      },
+      {
+        "batch": 32,
+        "operation": "head",
+        "variant": "m16n256",
+        "lengths": null,
+        "baseline_ms": 0.10731475055217743,
+        "candidate_ms": 0.09784799814224243,
+        "latency_ratio": 0.9117851706198378
+      },
+      {
+        "batch": 32,
+        "operation": "head",
+        "variant": "m32n256",
+        "lengths": null,
+        "baseline_ms": 0.10726550221443176,
+        "candidate_ms": 0.058524250984191895,
+        "latency_ratio": 0.5456017990499643
+      },
+      {
+        "batch": 32,
+        "operation": "head",
+        "variant": "m64n128",
+        "lengths": null,
+        "baseline_ms": 0.10720550268888474,
+        "candidate_ms": 0.06523425132036209,
+        "latency_ratio": 0.6084972290058176
+      },
+      {
+        "batch": 32,
+        "operation": "out",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.020143749192357063,
+        "candidate_ms": 0.010122999548912048,
+        "latency_ratio": 0.502538005822318
+      },
+      {
+        "batch": 32,
+        "operation": "out",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.02012925036251545,
+        "candidate_ms": 0.011875499971210957,
+        "latency_ratio": 0.5899623561404667
+      },
+      {
+        "batch": 32,
+        "operation": "out",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.020104749128222466,
+        "candidate_ms": 0.012025999836623669,
+        "latency_ratio": 0.5981671176260498
+      },
+      {
+        "batch": 32,
+        "operation": "out",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.020123500376939774,
+        "candidate_ms": 0.013179250061511993,
+        "latency_ratio": 0.6549183697988527
+      },
+      {
+        "batch": 32,
+        "operation": "w2",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.03785049915313721,
+        "candidate_ms": 0.014689750038087368,
+        "latency_ratio": 0.38809924219638253
+      },
+      {
+        "batch": 32,
+        "operation": "w2",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.03787299990653992,
+        "candidate_ms": 0.018950000405311584,
+        "latency_ratio": 0.5003564664028448
+      },
+      {
+        "batch": 32,
+        "operation": "w2",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.037912748754024506,
+        "candidate_ms": 0.017808500677347183,
+        "latency_ratio": 0.4697232794405808
+      },
+      {
+        "batch": 32,
+        "operation": "w2",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.03792475163936615,
+        "candidate_ms": 0.022328000515699387,
+        "latency_ratio": 0.5887448051874061
+      },
+      {
+        "batch": 32,
+        "operation": "ffn",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.06202949956059456,
+        "candidate_ms": 0.0128797497600317,
+        "latency_ratio": 0.20763910480125508
+      },
+      {
+        "batch": 32,
+        "operation": "ffn",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.06203024834394455,
+        "candidate_ms": 0.014781749807298183,
+        "latency_ratio": 0.23829905895808318
+      },
+      {
+        "batch": 32,
+        "operation": "ffn",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.06230825185775757,
+        "candidate_ms": 0.013396999798715115,
+        "latency_ratio": 0.2150116461187018
+      },
+      {
+        "batch": 32,
+        "operation": "ffn",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.06225825101137161,
+        "candidate_ms": 0.01818075031042099,
+        "latency_ratio": 0.29202153955626275
+      },
+      {
+        "batch": 32,
+        "operation": "attention",
+        "variant": "native64",
+        "lengths": "long",
+        "baseline_ms": 0.032327499240636826,
+        "candidate_ms": 0.02113424986600876,
+        "latency_ratio": 0.6537545545571384
+      },
+      {
+        "batch": 32,
+        "operation": "attention",
+        "variant": "native64",
+        "lengths": "mixed",
+        "baseline_ms": 0.03940200060606003,
+        "candidate_ms": 0.024070000275969505,
+        "latency_ratio": 0.6108826939175149
+      },
+      {
+        "batch": 64,
+        "operation": "head",
+        "variant": "m16n256",
+        "lengths": null,
+        "baseline_ms": 0.20788750052452087,
+        "candidate_ms": 0.18854649364948273,
+        "latency_ratio": 0.9069640703445909
+      },
+      {
+        "batch": 64,
+        "operation": "head",
+        "variant": "m32n256",
+        "lengths": null,
+        "baseline_ms": 0.20788049697875977,
+        "candidate_ms": 0.10161550343036652,
+        "latency_ratio": 0.4888169160031838
+      },
+      {
+        "batch": 64,
+        "operation": "head",
+        "variant": "m64n128",
+        "lengths": null,
+        "baseline_ms": 0.2078322470188141,
+        "candidate_ms": 0.06511349976062775,
+        "latency_ratio": 0.3132983485220815
+      },
+      {
+        "batch": 64,
+        "operation": "out",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.03146300092339516,
+        "candidate_ms": 0.010171500034630299,
+        "latency_ratio": 0.3232844845091368
+      },
+      {
+        "batch": 64,
+        "operation": "out",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.03136250004172325,
+        "candidate_ms": 0.011872749775648117,
+        "latency_ratio": 0.37856515774741006
+      },
+      {
+        "batch": 64,
+        "operation": "out",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.03132849931716919,
+        "candidate_ms": 0.012024999596178532,
+        "latency_ratio": 0.38383579993531264
+      },
+      {
+        "batch": 64,
+        "operation": "out",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.03134649991989136,
+        "candidate_ms": 0.013176250271499157,
+        "latency_ratio": 0.42034199368899827
+      },
+      {
+        "batch": 64,
+        "operation": "w2",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.06582725048065186,
+        "candidate_ms": 0.0147475004196167,
+        "latency_ratio": 0.22403336478334804
+      },
+      {
+        "batch": 64,
+        "operation": "w2",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.06611750274896622,
+        "candidate_ms": 0.019066249951720238,
+        "latency_ratio": 0.28836917849288174
+      },
+      {
+        "batch": 64,
+        "operation": "w2",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.06613325327634811,
+        "candidate_ms": 0.01800224930047989,
+        "latency_ratio": 0.27221176047781415
+      },
+      {
+        "batch": 64,
+        "operation": "w2",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.06613224744796753,
+        "candidate_ms": 0.022395500913262367,
+        "latency_ratio": 0.3386472073383415
+      },
+      {
+        "batch": 64,
+        "operation": "ffn",
+        "variant": "m16n64",
+        "lengths": null,
+        "baseline_ms": 0.1139407530426979,
+        "candidate_ms": 0.01583324931561947,
+        "latency_ratio": 0.13896037100690525
+      },
+      {
+        "batch": 64,
+        "operation": "ffn",
+        "variant": "m16n128",
+        "lengths": null,
+        "baseline_ms": 0.11437574774026871,
+        "candidate_ms": 0.015718000009655952,
+        "latency_ratio": 0.13742423826901948
+      },
+      {
+        "batch": 64,
+        "operation": "ffn",
+        "variant": "m32n64",
+        "lengths": null,
+        "baseline_ms": 0.11435875296592712,
+        "candidate_ms": 0.013787999749183655,
+        "latency_ratio": 0.1205679442245383
+      },
+      {
+        "batch": 64,
+        "operation": "ffn",
+        "variant": "m32n128",
+        "lengths": null,
+        "baseline_ms": 0.1144922524690628,
+        "candidate_ms": 0.018544750288128853,
+        "latency_ratio": 0.16197384441484255
+      },
+      {
+        "batch": 64,
+        "operation": "attention",
+        "variant": "native64",
+        "lengths": "long",
+        "baseline_ms": 0.05631374940276146,
+        "candidate_ms": 0.024977000430226326,
+        "latency_ratio": 0.4435328972963311
+      },
+      {
+        "batch": 64,
+        "operation": "attention",
+        "variant": "native64",
+        "lengths": "mixed",
+        "baseline_ms": 0.07023149728775024,
+        "candidate_ms": 0.028067000210285187,
+        "latency_ratio": 0.3996355096245488
+      }
+    ],
+    "scope": "Controlled nonzero operators; not full-model or end-to-end speedup"
+  },
+  "replay": {
+    "profile": "wide-ffn",
+    "teacher_steps": 768,
+    "cases": [
+      {
+        "batch": 32,
+        "sparse": false,
+        "steps": 256,
+        "logical_steps_per_trial": 4096,
+        "baseline_ms": 4.548915863037109,
+        "candidate_ms": 3.586670160293579,
+        "latency_ratio": 0.7884670256132015
+      },
+      {
+        "batch": 64,
+        "sparse": false,
+        "steps": 256,
+        "logical_steps_per_trial": 8192,
+        "baseline_ms": 7.158024311065674,
+        "candidate_ms": 4.842256546020508,
+        "latency_ratio": 0.6764794775193493
+      },
+      {
+        "batch": 64,
+        "sparse": true,
+        "steps": 256,
+        "logical_steps_per_trial": 4352,
+        "baseline_ms": 7.001536846160889,
+        "candidate_ms": 4.691704273223877,
+        "latency_ratio": 0.6700963483176485
+      }
+    ],
+    "profile_acceptance": {
+      "head-best": true,
+      "attention": true,
+      "wide": true,
+      "wide-out": false,
+      "wide-w2": false,
+      "wide-ffn": true,
+      "wide-projections": true,
+      "wide-tc": false
+    },
+    "dispatch_attribution": "Deterministic case/profile capture order; each graph has two warmups and one capture.",
+    "scope": "Fixed-token model replay only; no full-task speedup claim"
+  },
+  "retained_failed_runs": [
+    {
+      "run": "large_batch_20261129/raw/primitives-v1",
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29228899.859496914,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 25.99021590873599,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "b3e96502-daa9-4a18-b4b7-7e0d043c0958",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/large_batch_20261129/raw/primitives-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 25.979527082294226
+        },
+        "status_codes": {
+          "3963350": 1
+        }
+      }
+    }
+  ],
+  "correctness": {
+    "masked": true,
+    "teacher_steps": 1536,
+    "dispatch": {
+      "profile": "wide-ffn",
+      "submissions": 1382,
+      "scope": "eager and CUDA graph capture submissions; not replay counts"
+    }
+  },
+  "full": {
+    "profile": "wide-ffn",
+    "seconds": 315.06675032153726,
+    "events": 1008933,
+    "events_per_second": 3202.2833224081774,
+    "dispatch": {
+      "profile": "wide-ffn",
+      "submissions": 1254,
+      "scope": "eager and CUDA graph capture submissions; not replay counts"
+    },
+    "masked_build_provenance": {
+      "mode": "qualified_historical_qkv_parent_reconciliation",
+      "run": "full-ffn-s0",
+      "parent_sha256": "6a26391c346e87bf729d1a2b4a91bf1a4df09a50deb58601fa88d7c892b48374",
+      "generated_sha256": "e06e48b77f66da3a03bd604e6c89ec2c05ae2f27025175a53f3f37d572c92d30",
+      "limitation": "Original qkv.cu parent was NOT monitored in this run. Its current pinned bytes reproduce the sealed generated source using the archived pinned transform; this is not original per-run parent sealing."
+    },
+    "scope": "One complete full-task run; no repeated speedup or IC claim"
+  }
+}

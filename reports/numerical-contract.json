@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "status": "frozen_before_candidate",
+  "candidate_tested": false,
+  "calibration": "raw/diagnosis-final-v1/probe-results.json",
+  "calibration_sha256": "9d9101896b3e09f8bbadfbf1311114f6a0a8a6bee62908473da23f52f3b9cbe4",
+  "logits": {
+    "max_abs": 0.25,
+    "nrmse": 0.04195278882980347,
+    "min_cosine": 0.9997543096542358
+  },
+  "derivation": "Twice worst measured full-model standard BF16 B16 vs frozen BF16 B1 error; floors max_abs=.125, nrmse=.01, cosine_error=.0001. No candidate data used.",
+  "calibration_scope": "case0 contexts128/4096, 256 teacher steps each, identical starting prefill; standard F.linear BF16 batch16, shared attention implementation. Not FP32 full-model accuracy.",
+  "projection_reference": "Separate real-activation standard BF16 versus FP32 projection measurements are in calibration[].",
+  "candidate_checks": [
+    "Single step and 256-1024 teacher steps using identical tokens, including compression and capacity/refresh boundaries.",
+    "Check each step and worst row against all three logit bounds; retain first failing inputs and outputs.",
+    "Finite floating state and BF16 compute; changed active cache values use normalized RMS <= logit nrmse bound; validate layout and active extents explicitly.",
+    "No rescaling of these gates using candidate outputs. An unexpected baseline failure requires diagnosis, not silent widening.",
+    "Complete full-horizon and original IC/RankIC checks with seed noise controls remain required; numerical gates do not establish business equivalence."
+  ],
+  "strict_checks": [
+    "Exact masks, token indices, lengths and compression metadata.",
+    "Per-path generator identity and draw counts, reorder/independent-stream invariance for instrumentation-only changes.",
+    "Untouched/padded slots bitwise unchanged; no alias between mutable path states.",
+    "Generation-safe slot reuse, delayed/error completion and cleanup if enabled."
+  ],
+  "independent_approval": "Supervisor technical contract under approved plan; independent final review remains required. The earlier calibration draft was never approved."
+}

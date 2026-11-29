@@ -1,0 +1,143 @@
+{
+  "status": "complete",
+  "candidate": "triton BF16 out/w2 for B>=8 and FFN for B>=4; frozen B1",
+  "decision": "not recommended: one full pair has higher latency despite higher event throughput; keep opt-in for bounded pool screening",
+  "short_run": "raw/tensorcore-triton-v2",
+  "full_run": "raw/tensorcore-full-pair-v1",
+  "evidence_sha256": {
+    "src/tensorcore_linear.py": "14ed4ca7a555efaa661dd373a4b138924f2248c2b496ee537243009a1a891f47",
+    "src/tensorcore_kernels.py": "7c3d4ecdd47be8d34e00b2d1e76f092bce2472f5accda0f82ff77f4eaee0b635",
+    "scripts/tensorcore_probe.py": "7b1dc77831116d6f332f7871b77c6e9212a9f5f4ff47ba2402afb8edfe2b0b39",
+    "scripts/tensorcore_primitive_probe.py": "23faa9b8964871933fb413c1fc5c74e71b3ce6fea876ddfe99e69647849e5980",
+    "scripts/tensorcore_boundaries.py": "148d33ba849450fd6c9c0624fa39b7ca316f79279728e360bedbfbdf520eb822",
+    "scripts/tensorcore_full_task.py": "de3db7f23de76fa699d0347b28be9740d19e4a62e62181c51d85508a69a7988d",
+    "scripts/launch_tensorcore.py": "40078c21247b569e5fda93d24c05a0eee112d5c02ce76a93c63a51953ce1b9ee",
+    "scripts/payload_tensorcore.py": "eac00f1f7f53549805cf96bfc19cfba2fa6dd713c0016a6abe3723dc41424836",
+    "src/timing_multi.py": "df6136ab3e95e4afef1b6b1e18f9671a0e01c27f6b9d0c4f3115167cb77f88ea",
+    "reports/numerical-contract.json": "5eeb6f7caab3f5ea74f70088e62ab281a08bd2a2d03ff65d85261298725b8cde",
+    "raw/tensorcore-triton-v2/guard.jsonl": "8e45ab65481b651a27a2372cfbe1c869a312182440c365889bd1d5518a39a7f1",
+    "raw/tensorcore-triton-v2/observer-terminal.json": "5829853096d58b5370daf55a0cf98c19627ba629aba05b689dbc37d65f278aa9",
+    "raw/tensorcore-triton-v2/resource-summary.json": "c97a9604d3efbbcc37026ccf0d9b658c78a3811a18d772af0f0b60ca5f93eead",
+    "raw/tensorcore-triton-v2/collect-terminal.json": "8af37d8f3cdfddd22d7a9a8ac843b6b7227c660a099a90a917c7a2605a70b2e1",
+    "raw/tensorcore-triton-v2/source-manifest.json": "de512bcb0ee612e1605d7fa426289b0fbdfc4217c63cef3eaedf6ad950b4cba9",
+    "raw/tensorcore-triton-v2/source-manifest-after.json": "de512bcb0ee612e1605d7fa426289b0fbdfc4217c63cef3eaedf6ad950b4cba9",
+    "raw/tensorcore-triton-v2/input-manifest.json": "2fe6df37479a73177a549d249211e2db539568c0579fd79a92a7b98644f96f8f",
+    "raw/tensorcore-triton-v2/input-manifest-after.json": "2fe6df37479a73177a549d249211e2db539568c0579fd79a92a7b98644f96f8f",
+    "raw/tensorcore-full-pair-v1/guard.jsonl": "f2acaf853c5d3a719221014c068f09be767751b3c22c5916a44dac3741832136",
+    "raw/tensorcore-full-pair-v1/observer-terminal.json": "5ecf213fe27038c551d48b9a126087ee0ad78a4b438d92b3da6132b0a66bf753",
+    "raw/tensorcore-full-pair-v1/resource-summary.json": "e8acd153c23d2c9f7823c69a4943bb16ed8e9f79f6092066738b29d4866e0675",
+    "raw/tensorcore-full-pair-v1/collect-terminal.json": "8af37d8f3cdfddd22d7a9a8ac843b6b7227c660a099a90a917c7a2605a70b2e1",
+    "raw/tensorcore-full-pair-v1/source-manifest.json": "599017551103a82250f76c754f80edf3b987bde08cde4952b2fd0cb5860b0d9c",
+    "raw/tensorcore-full-pair-v1/source-manifest-after.json": "599017551103a82250f76c754f80edf3b987bde08cde4952b2fd0cb5860b0d9c",
+    "raw/tensorcore-full-pair-v1/input-manifest.json": "2fe6df37479a73177a549d249211e2db539568c0579fd79a92a7b98644f96f8f",
+    "raw/tensorcore-full-pair-v1/input-manifest-after.json": "2fe6df37479a73177a549d249211e2db539568c0579fd79a92a7b98644f96f8f",
+    "raw/tensorcore-triton-v2/candidate-results.json": "8283166fd41b5d92cd49aeb826310d53b30a296690195eaf09633602981fc857",
+    "raw/tensorcore-full-pair-v1/full-results.json": "19f440842421b1e313aa509637306c2aae6f5404fb15d670a99f1076792e9964",
+    "raw/tensorcore-full-pair-v1/baseline/repeat-1/result.json": "d764cd8956d2d07678dc38c0c22de2e31f2e5fd1173e777044f878ddf085ea48",
+    "raw/tensorcore-full-pair-v1/baseline/repeat-1/trajectories.json": "799541075cdb64bdd789b25332d24597118bede3351c38abcb516be2f7c32c16",
+    "raw/tensorcore-full-pair-v1/baseline/warmup.json": "0781fd34bba9d14affb9cf84b21838aa1f05ff2e22ddcd3c497003a1d3c9a601",
+    "raw/tensorcore-full-pair-v1/candidate/repeat-1/result.json": "f3fa7425a405f2d1aed3593fa8fa3e9db571ea679404a00ec456cd25a75469f7",
+    "raw/tensorcore-full-pair-v1/candidate/repeat-1/trajectories.json": "2bfd466b0c41b3adfad258da0219e2b68d2ffb33767f42b289399eb69f3ee075",
+    "raw/tensorcore-full-pair-v1/candidate/warmup.json": "01cf6fca30c3a3ae65f84a6e845a08b726476c22d9c96889d573e842f43e69cc"
+  },
+  "source_files": [
+    "src/tensorcore_linear.py",
+    "src/tensorcore_kernels.py",
+    "scripts/tensorcore_probe.py",
+    "scripts/tensorcore_primitive_probe.py",
+    "scripts/tensorcore_boundaries.py",
+    "scripts/tensorcore_full_task.py",
+    "scripts/launch_tensorcore.py",
+    "scripts/payload_tensorcore.py",
+    "src/timing_multi.py"
+  ],
+  "numerical": {
+    "teacher_steps": 1536,
+    "max_abs": 0.125,
+    "max_nrmse": 0.019660618156194687,
+    "min_cosine": 0.9999186992645264,
+    "limits": {
+      "max_abs": 0.25,
+      "nrmse": 0.04195278882980347,
+      "min_cosine": 0.9997543096542358
+    }
+  },
+  "model_windows": [
+    {
+      "context": 128,
+      "batch": 4,
+      "baseline": 1.7384289503097534,
+      "candidate": 1.6992989778518677
+    },
+    {
+      "context": 128,
+      "batch": 8,
+      "baseline": 2.0241189002990723,
+      "candidate": 1.9409329891204834
+    },
+    {
+      "context": 128,
+      "batch": 16,
+      "baseline": 2.5644569396972656,
+      "candidate": 2.1149890422821045
+    },
+    {
+      "context": 4096,
+      "batch": 4,
+      "baseline": 2.305419921875,
+      "candidate": 2.2606289386749268
+    },
+    {
+      "context": 4096,
+      "batch": 8,
+      "baseline": 2.595906972885132,
+      "candidate": 2.511136054992676
+    },
+    {
+      "context": 4096,
+      "batch": 16,
+      "baseline": 3.1519439220428467,
+      "candidate": 2.6863648891448975
+    }
+  ],
+  "full_pair": [
+    {
+      "arm": "baseline",
+      "result": "baseline/repeat-1/result.json",
+      "seconds": 379.7724956050515,
+      "events": 920815,
+      "events_per_second": 2424.648995533398,
+      "coverage": true,
+      "allocator": {
+        "allocated_bytes": 7698614272,
+        "reserved_bytes": 10949230592,
+        "max_allocated_bytes": 9419410432,
+        "max_reserved_bytes": 10949230592
+      }
+    },
+    {
+      "arm": "candidate",
+      "result": "candidate/repeat-1/result.json",
+      "seconds": 393.3413211107254,
+      "events": 979452,
+      "events_per_second": 2490.0816350395203,
+      "coverage": true,
+      "allocator": {
+        "allocated_bytes": 7699609088,
+        "reserved_bytes": 11012145152,
+        "max_allocated_bytes": 9420470784,
+        "max_reserved_bytes": 11012145152
+      }
+    }
+  ],
+  "rejected_initial": "raw/tensorcore-screen-v1: F.linear out/w2 only showed no short-window benefit; retained.",
+  "limitations": [
+    "One full pair only. Final three interleaved pairs, original baseline control and IC/RankIC plus seed-noise checks remain mandatory.",
+    "B32/B64 measurements are isolated projection/FFN operators, not a larger-batch full model or pool implementation.",
+    "Capacity tests use a controlled synthetic final-slot cache, not a real 16k teacher prefill.",
+    "Normal BF16 changes can alter event counts and sampled paths. Report event throughput separately from latency.",
+    "The short-run and full-run snapshots differ only by full-run entry support and helper additions; primitive/model candidate source hashes are checked against both.",
+    "scope_consistent=False on GPU steps reflects new raw outputs; accepted evidence requires unchanged collector source/input manifests and genuine clean terminals."
+  ],
+  "overall_project_complete": false
+}

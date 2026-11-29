@@ -1,0 +1,15 @@
+test_admission_enforces_capacity_and_case_limit (test_pool_driver.PoolDriverTests.test_admission_enforces_capacity_and_case_limit) ... ok
+test_config_and_driver_routing (test_pool_driver.PoolDriverTests.test_config_and_driver_routing) ... ok
+test_execute_records_actual_events_and_seed_offset (test_pool_driver.PoolDriverTests.test_execute_records_actual_events_and_seed_offset) ... ok
+test_execute_restores_seed_and_arguments_on_failure (test_pool_driver.PoolDriverTests.test_execute_restores_seed_and_arguments_on_failure) ... ok
+test_refresh_discards_borrowed_cache_without_mutating_arguments (test_pool_driver.PoolDriverTests.test_refresh_discards_borrowed_cache_without_mutating_arguments) ... ok
+test_refresh_rejects_unexpected_arity_before_calling_model (test_pool_driver.PoolDriverTests.test_refresh_rejects_unexpected_arity_before_calling_model) ... ok
+test_refresh_without_prior_cache_explicitly_requests_fresh_state (test_pool_driver.PoolDriverTests.test_refresh_without_prior_cache_explicitly_requests_fresh_state) ... ok
+test_summary_cannot_hide_missing_path_or_horizon (test_pool_driver.PoolDriverTests.test_summary_cannot_hide_missing_path_or_horizon) ... ok
+test_validation_rejects_changed_seeds_timing_and_task (test_pool_driver.PoolDriverTests.test_validation_rejects_changed_seeds_timing_and_task) ... ok
+test_workload_identity_matches_corrected_baseline (test_pool_driver.PoolDriverTests.test_workload_identity_matches_corrected_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.007s
+
+OK

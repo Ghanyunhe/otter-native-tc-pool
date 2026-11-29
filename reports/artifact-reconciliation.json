@@ -1,0 +1,32 @@
+{
+  "status": "reconciled",
+  "artifact_sha256": {
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/build/kernels16/forward.cubin": "fb8046a715bb99e246919cc997437420f3d4d738680a0b1a12743d25de563a0b",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/build/kernels16/combine.cubin": "dae85456cfd58cb3d325c52bdae75d5fca4b49546a412ae81e8749a87311d943",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/build/kernels16/build.json": "87ea3a3c38935452f6fb0400b2c75a0ce1d4b7665c2b8713449a117fb09383b8",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/build/strategy3/forward.cubin": "c592c0deb03c20a62415aeb48115d2ccc2e5e36c76fcc58d273aac0c0c00c031",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/build/strategy3/combine.cubin": "abaef68231638e680410685909298662f29d1266301655f3048bc61cf3d0bb4f",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/build/strategy3/build.json": "0c36e1f04b0079794cd5a12b0730906c50d344c9b8154c1aadd434ea1570e303",
+    "/hanv/hyh/projects/otterv2_migration_20261125/ic_eval_20261126/fast_A_source/lib/otter-native-simulator.so": "a95dfebb11be122261400776402c0a009fb16beabb974c7254969e1d549899d7"
+  },
+  "reconciled_runs": [
+    "raw/direct-baseline-s0",
+    "raw/direct-instrumented-s0",
+    "raw/masked-native64-s0",
+    "raw/masked-pool-native-correctness-v1"
+  ],
+  "evidence_sha256": {
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/final-source-manifest.json": "8df25c2ea6dffe667ab993498cd955a5101ac796d9a505f3ed7345ff12135ed5",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-sequential-r1/source-manifest.json": "bca08f35b6bded1ecc529951d21f5e8718d90b6f3dac755372aab1673b17d750",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-sequential-r1/source-manifest-after.json": "bca08f35b6bded1ecc529951d21f5e8718d90b6f3dac755372aab1673b17d750",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/v4-adapter/source-manifest.json": "3d0bd709b7ed8c9923f3e6b0cbd97d880edbd34e25a1da02de84fdc2f4d2d876",
+    "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-sequential-r1/worker/inputs.json": "15a48095d1a316e75fc8e9a32ad89e6e9f981e66c6511ec148370a843fa73e6d"
+  },
+  "basis": "Current attention cubins and build recipes match independently frozen release manifest and its prior complete sequential run before/after manifests. Simulator binary also matches original adapter source inventory and frozen complete sequential input identity.",
+  "limitations": [
+    "Historical listed launch manifests omitted these cubins/build recipes. This reconciliation does not retroactively create per-run before/after hashes.",
+    "No actual artifact change was observed; runtime loaders checked cubins against build recipes. New direct launches bind compiled artifacts and simulator metadata in both manifests.",
+    "JIT Triton compilation is identified by frozen Python sources and runtime environment, not a pre-run inventory of every generated cache binary.",
+    "Historical simulator build_identity.json was not per-run bound; simulator binary is reconciled against earlier inventory and dataset identity. New launchers bind both."
+  ]
+}

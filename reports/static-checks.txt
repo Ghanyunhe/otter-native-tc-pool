@@ -1,0 +1,2 @@
+AST parsing passed for 53 Python files.
+Shell syntax: run bash -n repro.sh separately.

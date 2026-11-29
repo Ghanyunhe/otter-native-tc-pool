@@ -1,0 +1,54 @@
+{
+  "mode": "direct_execution_user_authorized",
+  "status": "complete",
+  "candidate": {
+    "scheduler": "masked_fixed_slots",
+    "backend": "native",
+    "capacity": 64
+  },
+  "correctness_run": "raw/masked-pool-native-correctness-v2",
+  "teacher_steps": 1536,
+  "max_abs": 0.0,
+  "worst_nrmse": 0.0,
+  "lifecycle_checks": 17,
+  "cpu_tests": 82,
+  "comparisons": [
+    {
+      "seed_offset": 0,
+      "baseline_seconds": 379.2487878575921,
+      "candidate_seconds": 325.21158827468753,
+      "baseline_events": 920815,
+      "candidate_events": 920815,
+      "latency_ratio": 0.8575151686359627
+    },
+    {
+      "seed_offset": 100,
+      "baseline_seconds": 455.9290395192802,
+      "candidate_seconds": 363.0197483301163,
+      "baseline_events": 1011102,
+      "candidate_events": 1011102,
+      "latency_ratio": 0.7962198431424217
+    },
+    {
+      "seed_offset": 200,
+      "baseline_seconds": 326.97740825638175,
+      "candidate_seconds": 277.36978404968977,
+      "baseline_events": 870165,
+      "candidate_events": 870165,
+      "latency_ratio": 0.8482842454736358
+    }
+  ],
+  "remaining": [],
+  "retained_failures": [
+    "raw/direct-pool64-s0",
+    "raw/masked-pool-correctness-v1"
+  ],
+  "provenance_note": "Numericalv2 and seed100/200 pairs seal precompiled artifacts; seed0/control omissions independently reconciled with explicit historical limits.",
+  "recommended_default": "64-slot native BF16 masked pool",
+  "aggregate_latency_reduction": 0.16912896741514813,
+  "ic_status": "complete_smoke_evaluation",
+  "same_seed_ic_and_rankic_differences": 0.0,
+  "independent_review": "approve",
+  "full_reproduction": "passed",
+  "final_report_reverification": "passed"
+}

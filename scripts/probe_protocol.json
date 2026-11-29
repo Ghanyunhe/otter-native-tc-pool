@@ -1,0 +1,14 @@
+{
+  "protocol": "OTTER-DIAGNOSIS-20261129-v1",
+  "purpose": "Read-only frozen model diagnosis, no Tensor Core candidate or quality claim",
+  "case": 0,
+  "contexts": [128, 4096],
+  "batches": [16, 8, 4, 1],
+  "seed": 20261129,
+  "steps": 32,
+  "repeats": 3,
+  "warmup": 4,
+  "observer": "local read-only process/resource evidence through original formal_observer.py proxy",
+  "timing": "CUDA event intervals and synchronized wall reported separately; eager category timings are diagnostic and not graph replay attribution",
+  "claims": "Real prepared state prefixes and generated reference tokens; batch shrink sizes are controlled windows, not observed cohort completion; no full-horizon or end-to-end speed claim"
+}

@@ -1,0 +1,34 @@
+{
+  "stage": "entry",
+  "status": "cpu_foundation_only",
+  "gpu_execution": false,
+  "canonical_budget": "../native_batch_20261127/src/timing_budget.py",
+  "canonical_guard": "../native_batch_20261127/src/timing_guard.py",
+  "accepted_guardian": "../native_batch_continuous_20261128/launch_optimization.py",
+  "safety": "Explicit --enable-gpu, fixed bench interpreter, validated unique raw key and local short/full modes; payload existence before reservation. Accepted guardian checks assigned GPU UUID idle, holds canonical lock and reserves 1800 seconds, sets 1770 second deadline, monitors owner, requires successful observer terminal and cleans owned descendants. Full reservation retained. Read-only SHA-256 source manifest; no alternative canonical ledger.",
+  "payload_contract": {
+    "argv": [
+      "BENCH_PYTHON",
+      "scripts/payload_diagnosis.py",
+      "collect",
+      "KEY",
+      "MODE"
+    ],
+    "environment": [
+      "CUDA_VISIBLE_DEVICES fixed UUID",
+      "PYTHONDONTWRITEBYTECODE=1",
+      "FORMAL_OBSERVER_OUTPUT=raw/KEY absolute path",
+      "FORMAL_TRACKING_PYTHON=fixed bench interpreter",
+      "OTTER_DIAGNOSIS_MANIFEST_FILE=content-addressed source manifest",
+      "OTTER_DIAGNOSIS_INPUTS_FILE=content-addressed input manifest",
+      "TRITON_CACHE_DIR and TORCH_EXTENSIONS_DIR in isolated raw directory"
+    ],
+    "requirements": "Payload is implemented with live guardian ancestry/canonical reservation check, input and source integrity checks and real original observer proxy. GPU execution remains unmeasured."
+  },
+  "cpu_tests": "tests/test_launch_diagnosis.py covers default refusal, invalid and duplicate keys, absent payload, tracking gate, guardian binding, busy GPU, observer and child failures, cleanup and 1800-second accounting on an isolated fixture ledger; verifies canonical ledger hash unchanged. Pinned launcher run-step 673485ed-637c-4d98-a0cf-2ec286e3a052: 9 tests passed; safe repro step fb985f3f-707a-42d2-9811-4dcb85a1d104 passed. Earlier failed fixture step 35e3aa56-a08c-4694-be64-65d53750d461 remains in journal.",
+  "not_implemented": [
+    "GPU execution and diagnosis measurements",
+    "candidate optimization",
+    "independent final review"
+  ]
+}

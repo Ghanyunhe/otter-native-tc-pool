@@ -1,0 +1,2320 @@
+{
+  "ledger": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/comparison-budget/ledger.json",
+  "ledger_sha256": "f8ba33c92712b4cf64af5f842d96a06f58e8a6e4985b3660e9de805741d4eb20",
+  "limit_seconds": null,
+  "launches": [
+    {
+      "id": "2d474b9f-12f9-44e0-aaa7-74458f6104bd",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/normal",
+      "ledger_status": "finished",
+      "charged_seconds": 1,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077969.96121746,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 0.19842415675520897,
+        "reservation": {
+          "id": "2d474b9f-12f9-44e0-aaa7-74458f6104bd",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/normal",
+          "reserved_seconds": 34,
+          "charged_seconds": 1,
+          "status": "finished",
+          "elapsed_seconds": 0.19842415675520897
+        },
+        "ledger_sha256": "df84659cb62dca6bd7244b5f9bf0d2a9d97e505bc6d851aad1996fc78b68aecd"
+      },
+      "error": null
+    },
+    {
+      "id": "96bef6cd-0357-494e-a51b-054e9760a060",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/error",
+      "ledger_status": "held",
+      "charged_seconds": 34,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077970.564484958,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.05521463230252266,
+        "reservation": {
+          "id": "96bef6cd-0357-494e-a51b-054e9760a060",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/error",
+          "reserved_seconds": 34,
+          "charged_seconds": 34,
+          "status": "held",
+          "elapsed_seconds": 0.05521463230252266
+        },
+        "ledger_sha256": "b1f241db399993d9eeb4551af5aa04149062afa17a2b257999e8201e805d0ada"
+      },
+      "error": null
+    },
+    {
+      "id": "6a4e418f-f205-4ddd-9b9a-95054622649d",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/entry-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077971.09113039,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.09232011809945107,
+        "reservation": {
+          "id": "6a4e418f-f205-4ddd-9b9a-95054622649d",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/entry-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.09232011809945107
+        },
+        "ledger_sha256": "8511b0b6fe790d6c3a88fec900a045c1d855194a86bb3ff76baeaf9abe169c35"
+      },
+      "error": null
+    },
+    {
+      "id": "97e26e22-7c25-4aa2-83a5-bf6b46120903",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/entry-sigterm",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077971.53312668,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.09468082711100578,
+        "reservation": {
+          "id": "97e26e22-7c25-4aa2-83a5-bf6b46120903",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/entry-sigterm",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.09468082711100578
+        },
+        "ledger_sha256": "5c25d2618c51cbc4a7bed0fb763e5ea7107d5bb8e60621d5c188c5e43adf49ed"
+      },
+      "error": null
+    },
+    {
+      "id": "cc4e52ba-80e9-45a1-ae8c-220e10bf051c",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/exp-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077972.023740984,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.09274881333112717,
+        "reservation": {
+          "id": "cc4e52ba-80e9-45a1-ae8c-220e10bf051c",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/exp-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.09274881333112717
+        },
+        "ledger_sha256": "19747b3d7698460c338e0073f1dce5c79bc9dba05ce615f15abefa355ee44f9b"
+      },
+      "error": null
+    },
+    {
+      "id": "2f7a97f4-ad47-450e-9c0a-f9cafcbd14a7",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/run-step-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077972.365180213,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.08754219114780426,
+        "reservation": {
+          "id": "2f7a97f4-ad47-450e-9c0a-f9cafcbd14a7",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/run-step-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.08754219114780426
+        },
+        "ledger_sha256": "235295fc0af46fee4426da922e5313c19a4f1c0d989d5a70510661c49401fe2d"
+      },
+      "error": null
+    },
+    {
+      "id": "e565456a-a52c-479d-9520-7a1a33335577",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/leader-exits",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077972.680273365,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.07706284523010254,
+        "reservation": {
+          "id": "e565456a-a52c-479d-9520-7a1a33335577",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/leader-exits",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.07706284523010254
+        },
+        "ledger_sha256": "76086913b8f2d2cbcd80efee81fd62e99ffdf3c3eaf3ba69952a4e5519a031dc"
+      },
+      "error": null
+    },
+    {
+      "id": "6d208a44-1233-4425-aeeb-5ec4b674a018",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/timeout",
+      "ledger_status": "held",
+      "charged_seconds": 31,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077974.129185926,
+        "reason": "timeout",
+        "clean": true,
+        "normal": false,
+        "elapsed": 1.0524246655404568,
+        "reservation": {
+          "id": "6d208a44-1233-4425-aeeb-5ec4b674a018",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/timeout",
+          "reserved_seconds": 31,
+          "charged_seconds": 31,
+          "status": "held",
+          "elapsed_seconds": 1.0524246655404568
+        },
+        "ledger_sha256": "952e506c97f90bbd34577835a42a7d8ade7c509b524122ac3eb4c73a65f66e2b"
+      },
+      "error": null
+    },
+    {
+      "id": "c5cc18ec-9f0e-4e88-92dd-1ee68410efbf",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/startup-race",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29077974.58704972,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.0318601131439209,
+        "reservation": {
+          "id": "c5cc18ec-9f0e-4e88-92dd-1ee68410efbf",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain/startup-race",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.0318601131439209
+        },
+        "ledger_sha256": "87b2e12c35e9a129b146694a0ff957d5d21b81b175537042a566bb34c7cec7f5"
+      },
+      "error": null
+    },
+    {
+      "id": "187ad4f9-0c44-4891-be51-035b0f9a5371",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/normal",
+      "ledger_status": "finished",
+      "charged_seconds": 1,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078322.630219597,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 0.42112502455711365,
+        "reservation": {
+          "id": "187ad4f9-0c44-4891-be51-035b0f9a5371",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/normal",
+          "reserved_seconds": 34,
+          "charged_seconds": 1,
+          "status": "finished",
+          "elapsed_seconds": 0.42112502455711365
+        },
+        "ledger_sha256": "33dbe2ea9327cc2d21c631e88fde2d266373a6b588238bd7957d7713227bbae7"
+      },
+      "error": null
+    },
+    {
+      "id": "b40d7c66-66dc-4e16-9426-1af7d56c6268",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/error",
+      "ledger_status": "held",
+      "charged_seconds": 34,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078323.140006185,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.27434198930859566,
+        "reservation": {
+          "id": "b40d7c66-66dc-4e16-9426-1af7d56c6268",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/error",
+          "reserved_seconds": 34,
+          "charged_seconds": 34,
+          "status": "held",
+          "elapsed_seconds": 0.27434198930859566
+        },
+        "ledger_sha256": "47fe6ce1eb79de0ebd7214dc2ec4ffa0a7253589e81ba8febf4db19d6665f2ab"
+      },
+      "error": null
+    },
+    {
+      "id": "34e0b52a-68b4-4937-b354-bd48db6dbf82",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/parent-error",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078323.613334015,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.2477499544620514,
+        "reservation": {
+          "id": "34e0b52a-68b4-4937-b354-bd48db6dbf82",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/parent-error",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.2477499544620514
+        },
+        "ledger_sha256": "f135cc7597819d74a4474a8f76af10640b5cefebe50da4038c5e9021a00dab14"
+      },
+      "error": null
+    },
+    {
+      "id": "b10b86c8-101b-4c60-bb7b-57cf8cc5b0cc",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/entry-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078324.101300254,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.305807638913393,
+        "reservation": {
+          "id": "b10b86c8-101b-4c60-bb7b-57cf8cc5b0cc",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/entry-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.305807638913393
+        },
+        "ledger_sha256": "df9c64f6f20f095a17fbf02bb2ce9ce6f55cb54b38599a6423bbe5fec3d5eb8c"
+      },
+      "error": null
+    },
+    {
+      "id": "3b8221a6-eca1-498d-b2cc-3b18c3df46f0",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/entry-sigterm",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078324.594126966,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.2990804463624954,
+        "reservation": {
+          "id": "3b8221a6-eca1-498d-b2cc-3b18c3df46f0",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/entry-sigterm",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.2990804463624954
+        },
+        "ledger_sha256": "5e7bfe8dbb53b5cd9fad7def58c1680d551ef47de752f8e785faebd0662410bb"
+      },
+      "error": null
+    },
+    {
+      "id": "3fe6782b-8a4b-4e26-8292-b0293f7d72d8",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/exp-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078325.036075857,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.30124928429722786,
+        "reservation": {
+          "id": "3fe6782b-8a4b-4e26-8292-b0293f7d72d8",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/exp-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.30124928429722786
+        },
+        "ledger_sha256": "00ce8e43ee4e120b457e627a9dfc047c6b4619323b862e5b29797c1e2e16e6b8"
+      },
+      "error": null
+    },
+    {
+      "id": "eadace0f-47b4-402c-af14-ef9af74643df",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/run-step-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078325.37721544,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.3076803423464298,
+        "reservation": {
+          "id": "eadace0f-47b4-402c-af14-ef9af74643df",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/run-step-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.3076803423464298
+        },
+        "ledger_sha256": "387342c333e956e244c95db42bb145ba5ca512f73314c84dc7db7c2225fa68d5"
+      },
+      "error": null
+    },
+    {
+      "id": "4ce6c396-ed65-492a-a1d6-cb07ae50bf7c",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/leader-exits",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078325.693625282,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.29824283719062805,
+        "reservation": {
+          "id": "4ce6c396-ed65-492a-a1d6-cb07ae50bf7c",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/leader-exits",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.29824283719062805
+        },
+        "ledger_sha256": "60d8d79f86749de919bd09a1a95fc7dd6684ce902c322608ac53fb7c7d0391e9"
+      },
+      "error": null
+    },
+    {
+      "id": "7bf6771f-108c-4cc7-a564-568aad8cb2ef",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/timeout",
+      "ledger_status": "held",
+      "charged_seconds": 31,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078326.968364555,
+        "reason": "timeout",
+        "clean": true,
+        "normal": false,
+        "elapsed": 1.0515700541436672,
+        "reservation": {
+          "id": "7bf6771f-108c-4cc7-a564-568aad8cb2ef",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/timeout",
+          "reserved_seconds": 31,
+          "charged_seconds": 31,
+          "status": "held",
+          "elapsed_seconds": 1.0515700541436672
+        },
+        "ledger_sha256": "4261df605db851c73d0323d6702e0cf92b79d663942eb803e193976b300461fd"
+      },
+      "error": null
+    },
+    {
+      "id": "329ab2b3-4f15-4f43-adbc-371817aeaa73",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/startup-race",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078327.58606691,
+        "reason": "owner_dead_before_spawn",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.4309912174940109,
+        "reservation": {
+          "id": "329ab2b3-4f15-4f43-adbc-371817aeaa73",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/startup-race",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.4309912174940109
+        },
+        "ledger_sha256": "0131273fc3fcf059ac4ce7abec314ba1dc9b807729ff3d967c00248e410f214c"
+      },
+      "error": null
+    },
+    {
+      "id": "c9298c66-fec9-4e94-990e-61330b1cb753",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/concurrent-entry",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078328.31609781,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.7111497856676579,
+        "reservation": {
+          "id": "c9298c66-fec9-4e94-990e-61330b1cb753",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v3/concurrent-entry",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.7111497856676579
+        },
+        "ledger_sha256": "a0acb755725f667a0a1d08ee07d5f53b1c21ab7e811a3a32705197b88314da95"
+      },
+      "error": null
+    },
+    {
+      "id": "78288c2f-79b0-4663-88a9-f10d720fca89",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/normal",
+      "ledger_status": "finished",
+      "charged_seconds": 1,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078519.90353023,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 0.4071131721138954,
+        "reservation": {
+          "id": "78288c2f-79b0-4663-88a9-f10d720fca89",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/normal",
+          "reserved_seconds": 34,
+          "charged_seconds": 1,
+          "status": "finished",
+          "elapsed_seconds": 0.4071131721138954
+        },
+        "ledger_sha256": "eea3e57ce72769f026f95f2fab2c9f7dc696b88b06a43ef66e1089830a70d15b"
+      },
+      "error": null
+    },
+    {
+      "id": "dff8dffe-7186-4409-b563-99fea3048f19",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/error",
+      "ledger_status": "held",
+      "charged_seconds": 34,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078520.409714486,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.27380697801709175,
+        "reservation": {
+          "id": "dff8dffe-7186-4409-b563-99fea3048f19",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/error",
+          "reserved_seconds": 34,
+          "charged_seconds": 34,
+          "status": "held",
+          "elapsed_seconds": 0.27380697801709175
+        },
+        "ledger_sha256": "9f6f3e92e78a9c5533880b5eea5fd427875bebe2cc42ab270ac59ae7f4e6e1a9"
+      },
+      "error": null
+    },
+    {
+      "id": "85956091-6972-4002-b6e4-5823bfe8ba09",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/parent-error",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078520.889006678,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.2529420964419842,
+        "reservation": {
+          "id": "85956091-6972-4002-b6e4-5823bfe8ba09",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/parent-error",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.2529420964419842
+        },
+        "ledger_sha256": "f1e60a722cbac6666a4d40c837de00cc2f6db264143cdb810b9c76cc3b730d4c"
+      },
+      "error": null
+    },
+    {
+      "id": "a257a9f3-7b0c-4734-ae63-205e3ef73f1a",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/entry-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078521.525045164,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.30458326265215874,
+        "reservation": {
+          "id": "a257a9f3-7b0c-4734-ae63-205e3ef73f1a",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/entry-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.30458326265215874
+        },
+        "ledger_sha256": "170dfa4db0dd8b379ec3b5b7ff4216ad11648c0394dff41b5bcc7be5f384ff5d"
+      },
+      "error": null
+    },
+    {
+      "id": "25736d46-9f1d-41d0-808d-fdc80b4fb73f",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/entry-sigterm",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078521.964351665,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.30614740401506424,
+        "reservation": {
+          "id": "25736d46-9f1d-41d0-808d-fdc80b4fb73f",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/entry-sigterm",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.30614740401506424
+        },
+        "ledger_sha256": "a96c58b8bc89de9ead597470d9302dfcc15433a99c970c532237f19b1ac5f85d"
+      },
+      "error": null
+    },
+    {
+      "id": "0bf6ca8c-c955-4374-bef8-1566a7eb98ba",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/exp-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078522.42283623,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.3271789737045765,
+        "reservation": {
+          "id": "0bf6ca8c-c955-4374-bef8-1566a7eb98ba",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/exp-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.3271789737045765
+        },
+        "ledger_sha256": "c78ce0bcc6e3d731db577b7fbaa757e1d91724b5a3a5c648c3727f0433a21c97"
+      },
+      "error": null
+    },
+    {
+      "id": "b836e4f5-3225-4599-ab23-145663683334",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/run-step-sigkill",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078522.76005073,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.3039197735488415,
+        "reservation": {
+          "id": "b836e4f5-3225-4599-ab23-145663683334",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/run-step-sigkill",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.3039197735488415
+        },
+        "ledger_sha256": "51b89d4ef70e8a6dd2bc11a2b120e764cef31e771de71c4ffbc1a69c983fabdc"
+      },
+      "error": null
+    },
+    {
+      "id": "63a85fc4-9997-4670-b618-fb33c27ecb9c",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/leader-exits",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078523.09478976,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.30791401863098145,
+        "reservation": {
+          "id": "63a85fc4-9997-4670-b618-fb33c27ecb9c",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/leader-exits",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.30791401863098145
+        },
+        "ledger_sha256": "13a7e7ffa1fe46f3bcc73909921b1067bbf7a4b7ffa1d94e52a01a22fe05bb58"
+      },
+      "error": null
+    },
+    {
+      "id": "4620c4cb-8156-4033-a559-5a7e289cf409",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/timeout",
+      "ledger_status": "held",
+      "charged_seconds": 31,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078524.37743545,
+        "reason": "timeout",
+        "clean": true,
+        "normal": false,
+        "elapsed": 1.0483225993812084,
+        "reservation": {
+          "id": "4620c4cb-8156-4033-a559-5a7e289cf409",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/timeout",
+          "reserved_seconds": 31,
+          "charged_seconds": 31,
+          "status": "held",
+          "elapsed_seconds": 1.0483225993812084
+        },
+        "ledger_sha256": "19bacc918aaa845bb24e4d05d2b2e30aeffdf792dbf51235656fd70c4b29b5e9"
+      },
+      "error": null
+    },
+    {
+      "id": "75ec659a-aa9a-47c3-bde9-9ee6b5943192",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/startup-race",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078525.040401015,
+        "reason": "owner_dead_before_spawn",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.4240739904344082,
+        "reservation": {
+          "id": "75ec659a-aa9a-47c3-bde9-9ee6b5943192",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/startup-race",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.4240739904344082
+        },
+        "ledger_sha256": "6480b2ee6246ef240dfddc4899149b411162d6701e31c52c7150ff77d0369b1d"
+      },
+      "error": null
+    },
+    {
+      "id": "b9fbf61e-325a-4cfd-a14a-8f4e0a60ffff",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/concurrent-entry",
+      "ledger_status": "held",
+      "charged_seconds": 35,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29078525.76346389,
+        "reason": "owner_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 0.7067367807030678,
+        "reservation": {
+          "id": "b9fbf61e-325a-4cfd-a14a-8f4e0a60ffff",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/safety-attempt3/production-chain-v4/concurrent-entry",
+          "reserved_seconds": 35,
+          "charged_seconds": 35,
+          "status": "held",
+          "elapsed_seconds": 0.7067367807030678
+        },
+        "ledger_sha256": "42c8b53f087776f5c2be5216a4ef93e2298dc0ac93475adecda6fa05d3ff8397"
+      },
+      "error": null
+    },
+    {
+      "id": "e0abce71-1431-4755-b6b7-288487f379f2",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/platform-preflight-approved-run",
+      "ledger_status": "held",
+      "charged_seconds": 150,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29117725.67317936,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 32.93543819338083,
+        "reservation": {
+          "id": "e0abce71-1431-4755-b6b7-288487f379f2",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/platform-preflight-approved-run",
+          "reserved_seconds": 150,
+          "charged_seconds": 150,
+          "status": "held",
+          "elapsed_seconds": 32.93543819338083
+        },
+        "ledger_sha256": "2aca1ffc345e1b8d96a9a73e954ed3364ceef263c78fc591ca6484fd2057ea27",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "b9abcfa2-83ee-410d-86c4-eb14352836f3",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b4-r2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29130892.3678973,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 418.53002912923694,
+        "reservation": {
+          "id": "b9abcfa2-83ee-410d-86c4-eb14352836f3",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b4-r2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 418.53002912923694
+        },
+        "ledger_sha256": "5ab1928a444199ede104dbe0ffd1030e1e8fb0463f02f2bbfd9b9181116a27d7",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "ccb01059-a3ca-4ab5-9d47-6ea664541e87",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b4-r3",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29131438.751795523,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 418.4352561198175,
+        "reservation": {
+          "id": "ccb01059-a3ca-4ab5-9d47-6ea664541e87",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b4-r3",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 418.4352561198175
+        },
+        "ledger_sha256": "7cb18964123fadfbbbb9e1d566cf21122ef5dc349379e5727c0e96b4714b1058",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "6e8ae6ce-830f-4872-8f50-5c35d00fd2c9",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b8-r1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29131892.507039845,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 349.3727403432131,
+        "reservation": {
+          "id": "6e8ae6ce-830f-4872-8f50-5c35d00fd2c9",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b8-r1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 349.3727403432131
+        },
+        "ledger_sha256": "d18f9157e85438dcc59b8567b895c357812d6bf2e73dd1cee20f9ded2b43cc5e",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "fa3931d7-baf2-4916-8535-bf8ba95a3fec",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b8-r2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29132337.203249946,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 352.2890982963145,
+        "reservation": {
+          "id": "fa3931d7-baf2-4916-8535-bf8ba95a3fec",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b8-r2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 352.2890982963145
+        },
+        "ledger_sha256": "d820f8c1783f695e025c1d7411aca8a895bc783d8c254f88618910d9732da899",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "83af5c0f-2038-49d4-9936-50208c9cf0cd",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b8-r3",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29132792.148109037,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 353.4331595040858,
+        "reservation": {
+          "id": "83af5c0f-2038-49d4-9936-50208c9cf0cd",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b8-r3",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 353.4331595040858
+        },
+        "ledger_sha256": "f9781aca8a10dd61c8e7f71778e2fb8ff30749d246de4cffdccccddb192c813b",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "6d12ab56-0771-410b-b51d-1320ca8fb927",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b16-r1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29133210.722516768,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 317.3374581709504,
+        "reservation": {
+          "id": "6d12ab56-0771-410b-b51d-1320ca8fb927",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b16-r1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 317.3374581709504
+        },
+        "ledger_sha256": "c69c52cd6cf29d1eacec12082c951598c8af47014d07fe9968952de89a125208",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "e219e6d4-7547-40d9-89d1-2c484c1bf419",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b16-r2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29133635.242093734,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 326.6008014716208,
+        "reservation": {
+          "id": "e219e6d4-7547-40d9-89d1-2c484c1bf419",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b16-r2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 326.6008014716208
+        },
+        "ledger_sha256": "0eb9e8f74ab588d0c4aa50cf9369725f348a6731624775e62beb1a77a87d9291",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "381877fc-1987-4bc0-96ca-db3ef95fc04e",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b16-r3",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29134076.335364923,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 326.42206232249737,
+        "reservation": {
+          "id": "381877fc-1987-4bc0-96ca-db3ef95fc04e",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/b16-r3",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 326.42206232249737
+        },
+        "ledger_sha256": "b0eb5d60ee3851b570c752234294f1c7e97c0c486d8c812eac5fa5b8c9e4b84a",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "ed75a2f5-ea3b-4a5d-90e3-99fba1031251",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/serial-resource",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29134664.589141354,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 483.062089625746,
+        "reservation": {
+          "id": "ed75a2f5-ea3b-4a5d-90e3-99fba1031251",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_20261127/raw/api-continuation/formal-matrix-v1/serial-resource",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 483.062089625746
+        },
+        "ledger_sha256": "0cbce931d1af668b8c63b46f9b2e4a161f3194f8ca02ef3bd22319a81552bb1d",
+        "full_reservation_retained": true,
+        "measured_end": "last_owned_wait",
+        "exit_status_coverage": "direct and adopted children; wrapper-reaped exit codes unavailable",
+        "tracking_status": "not_inferred"
+      },
+      "error": null
+    },
+    {
+      "id": "dfc9df29-c948-42df-98a3-819593609c43",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/baseline-profile-1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29146290.890755016,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 318.1374242566526,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "dfc9df29-c948-42df-98a3-819593609c43",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/baseline-profile-1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 318.12531565502286
+        },
+        "status_codes": {
+          "3766340": 1,
+          "3766363": -9,
+          "3766365": -9
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "f617b912-7877-4a00-bd47-3e7f7b8e3d6c",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/stable-pilot",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29146698.110426724,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 283.02852500230074,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "f617b912-7877-4a00-bd47-3e7f7b8e3d6c",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/stable-pilot",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 283.0112773217261
+        },
+        "status_codes": {
+          "3770079": 0,
+          "3770100": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "c63a71f2-c567-402b-9d63-ee8578ebad71",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/queued-stable-pilot",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29147048.86811811,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 268.9190727286041,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "c63a71f2-c567-402b-9d63-ee8578ebad71",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/queued-stable-pilot",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 268.90436677634716
+        },
+        "status_codes": {
+          "3772510": 0,
+          "3772531": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "19439b2f-9664-4e39-8401-3866432c0405",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/head-pilot",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29147468.357971657,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 266.77781814709306,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "19439b2f-9664-4e39-8401-3866432c0405",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/head-pilot",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 266.76438815519214
+        },
+        "status_codes": {
+          "3775050": 0,
+          "3775071": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "86e7a089-9c9d-4aa0-ad8b-c11c1fb911ad",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/baseline-r1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29147847.49664135,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 286.7824218310416,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "86e7a089-9c9d-4aa0-ad8b-c11c1fb911ad",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/baseline-r1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 286.76677430793643
+        },
+        "status_codes": {
+          "3776415": 0,
+          "3776436": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "58f4b26f-5c03-433a-866e-dcdcf9612630",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/candidate-r1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29148122.439951796,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 256.78438544645905,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "58f4b26f-5c03-433a-866e-dcdcf9612630",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/candidate-r1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 256.77098040655255
+        },
+        "status_codes": {
+          "3778473": 0,
+          "3778494": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "a59827f8-9ee0-4ede-af65-2565bc6f5c9d",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/baseline-r2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29148426.377264287,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 285.0157733634114,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "a59827f8-9ee0-4ede-af65-2565bc6f5c9d",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/baseline-r2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 285.0012307204306
+        },
+        "status_codes": {
+          "3781789": 0,
+          "3781810": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "33aa0bde-b596-4ae7-8bb7-5157cd887bf0",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/candidate-r2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29148711.667745344,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 265.469226911664,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "33aa0bde-b596-4ae7-8bb7-5157cd887bf0",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/candidate-r2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 265.4519497528672
+        },
+        "status_codes": {
+          "3783850": 0,
+          "3783871": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "073860d4-9f7d-402a-82ee-2edc8a56a275",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/baseline-r3",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29149024.967028093,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 293.1892817169428,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "073860d4-9f7d-402a-82ee-2edc8a56a275",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/baseline-r3",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 293.172367092222
+        },
+        "status_codes": {
+          "3785666": 0,
+          "3785689": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "db1a8cb5-fe54-436a-9e4a-75cacdf096dc",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/candidate-r3",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29149302.38855466,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 258.7461038976908,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "db1a8cb5-fe54-436a-9e4a-75cacdf096dc",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_optimization_20261128/raw/candidate-r3",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 258.73052904754877
+        },
+        "status_codes": {
+          "3787658": 0,
+          "3787679": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "c625880a-1ce2-473f-8f86-c4cdefbe2b64",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/token-pilot",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29153004.77574012,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 249.019859559834,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "c625880a-1ce2-473f-8f86-c4cdefbe2b64",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/token-pilot",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 249.01101772114635
+        },
+        "status_codes": {
+          "3799638": 0,
+          "3799673": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "89ebc01f-82cc-48e3-91b4-df52290fa88f",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/single-reference",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29153369.613295972,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 247.16704368963838,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "89ebc01f-82cc-48e3-91b4-df52290fa88f",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/single-reference",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 247.15489823371172
+        },
+        "status_codes": {
+          "3802017": 0,
+          "3802038": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "86538748-a638-4358-a3e9-765d37816db1",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/ffn-screen",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29153737.49556787,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 26.695225052535534,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "86538748-a638-4358-a3e9-765d37816db1",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/ffn-screen",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 26.685878362506628
+        },
+        "status_codes": {
+          "3805833": 0,
+          "3805854": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "cea33f20-4db2-4c43-95c0-c7984e45ab4b",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-serial-r1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29155269.814154644,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 1095.658870331943,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "cea33f20-4db2-4c43-95c0-c7984e45ab4b",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-serial-r1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 1095.6355395317078
+        },
+        "status_codes": {
+          "3809055": 0,
+          "3809076": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "bdc6b95b-1a98-4b5f-8f88-00f5c26d59e4",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-sequential-r1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29155783.071206965,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 496.74661929160357,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "bdc6b95b-1a98-4b5f-8f88-00f5c26d59e4",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-sequential-r1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 496.7304436080158
+        },
+        "status_codes": {
+          "3817244": 0,
+          "3817265": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "4041b547-2709-4207-902d-743861a3bc5f",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-singleton-r1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29156382.353187375,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 496.80075877159834,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "4041b547-2709-4207-902d-743861a3bc5f",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-singleton-r1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 496.7856806591153
+        },
+        "status_codes": {
+          "3821771": 0,
+          "3821792": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "0dd18ed8-ba74-4d76-95e0-024807089765",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-ragged-r1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29156529.419173516,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 20.23608122766018,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "0dd18ed8-ba74-4d76-95e0-024807089765",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-ragged-r1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 20.22799188643694
+        },
+        "status_codes": {
+          "3827148": 1,
+          "3827169": -9,
+          "3827171": -9
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "238c5757-0145-4181-a63d-409c27bb40f7",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-ragged-valid1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29157089.591070782,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 481.8883349262178,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "238c5757-0145-4181-a63d-409c27bb40f7",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_batch_continuous_20261128/raw/multi-ragged-valid1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 481.8728527016938
+        },
+        "status_codes": {
+          "3828082": 0,
+          "3828103": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "071990af-2c03-45a1-8e77-78d711739ce6",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/probe-smoke-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29206400.679238603,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 71.23520916327834,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "071990af-2c03-45a1-8e77-78d711739ce6",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/probe-smoke-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 71.22496412694454
+        },
+        "status_codes": {
+          "3902049": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "259fefa2-fba9-43d5-87b0-2585207e4a99",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-20261129-01",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29206736.924079996,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 24.894120011478662,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "259fefa2-fba9-43d5-87b0-2585207e4a99",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-20261129-01",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 24.87797501683235
+        },
+        "status_codes": {
+          "3903454": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "a14f395e-6308-484c-911a-b442d117c528",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-profile-01",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29206850.06580587,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 25.979419890791178,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "a14f395e-6308-484c-911a-b442d117c528",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-profile-01",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 25.971049431711435
+        },
+        "status_codes": {
+          "3904060": 1
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "94fefbb7-3e8c-4ede-be42-0b5892cba5f9",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-events-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29207512.701340493,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 37.37058087810874,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "94fefbb7-3e8c-4ede-be42-0b5892cba5f9",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-events-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 37.36052745580673
+        },
+        "status_codes": {
+          "3905931": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "0cd7cece-aeb4-45eb-901e-e215db72876f",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-events-v2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29207600.475634366,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 18.129054006189108,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "0cd7cece-aeb4-45eb-901e-e215db72876f",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-events-v2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 18.118181630969048
+        },
+        "status_codes": {
+          "3906275": 1
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "21eff479-63cc-4048-afb0-c3129cc8dda9",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-events-v3",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29207693.671705816,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 37.490028977394104,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "21eff479-63cc-4048-afb0-c3129cc8dda9",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/measure-events-v3",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 37.48203070834279
+        },
+        "status_codes": {
+          "3906661": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "d4e6a702-efe3-49d2-9f03-a1c1f7e04226",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/diagnosis-final-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29207881.773939107,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 37.70403836295009,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "d4e6a702-efe3-49d2-9f03-a1c1f7e04226",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/diagnosis-final-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 37.69564524665475
+        },
+        "status_codes": {
+          "3907227": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "2513de08-f8b7-4573-bc07-24331ecedc41",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/tensorcore-screen-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29208703.33799106,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 20.923529729247093,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "2513de08-f8b7-4573-bc07-24331ecedc41",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/tensorcore-screen-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 20.91558562964201
+        },
+        "status_codes": {
+          "3909901": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "9a023898-53f1-45a5-8fbd-47542a702a1c",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/tensorcore-triton-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29209188.20377581,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 24.396701220422983,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "9a023898-53f1-45a5-8fbd-47542a702a1c",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/tensorcore-triton-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 24.388167206197977
+        },
+        "status_codes": {
+          "3911136": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "2f954a95-e403-4f71-b615-72de740b6f4e",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/tensorcore-triton-v2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29209319.705467835,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 36.15699506178498,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "2f954a95-e403-4f71-b615-72de740b6f4e",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/tensorcore-triton-v2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 36.14865626767278
+        },
+        "status_codes": {
+          "3911554": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "107d63e6-e51d-448d-b86b-52ad97c5a9f4",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/tensorcore-full-pair-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29210381.622585785,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 984.9194797985256,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "107d63e6-e51d-448d-b86b-52ad97c5a9f4",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/tensorcore-full-pair-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 984.9104482866824
+        },
+        "status_codes": {
+          "3911905": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "0207aeda-f286-477a-878d-f72b21ceec6e",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/pool-screen-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29212648.235617246,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 24.25362803414464,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "0207aeda-f286-477a-878d-f72b21ceec6e",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/pool-screen-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 24.244239892810583
+        },
+        "status_codes": {
+          "3919166": 1
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "3bd74792-d109-4d48-a494-a9cfff83504b",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/pool-screen-v2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29212771.674860906,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 15.993254583328962,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "3bd74792-d109-4d48-a494-a9cfff83504b",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/pool-screen-v2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 15.983492653816938
+        },
+        "status_codes": {
+          "3919616": 1
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "ca2a85ba-3728-4895-9866-3d931024a146",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/pool-screen-v3",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29212851.55886511,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 16.367107406258583,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "ca2a85ba-3728-4895-9866-3d931024a146",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/pool-screen-v3",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 16.35645354911685
+        },
+        "status_codes": {
+          "3919914": 1
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "b60ecb32-7330-4d95-abcb-9d109f0294a8",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/pool-screen-v4",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29212955.699004903,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 27.44344597682357,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "b60ecb32-7330-4d95-abcb-9d109f0294a8",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/pool-screen-v4",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 27.434025824069977
+        },
+        "status_codes": {
+          "3920233": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "b28460b5-b622-44c0-ac3b-2adb235ed7aa",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/fixed-pool-correctness-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29219617.94365311,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 57.008785989135504,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "b28460b5-b622-44c0-ac3b-2adb235ed7aa",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/fixed-pool-correctness-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 56.9992754124105
+        },
+        "status_codes": {
+          "3934735": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "45474c4c-8094-48a4-87b8-fc1e80d97d07",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-baseline-s0",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29220154.574507177,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 437.6957470960915,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "45474c4c-8094-48a4-87b8-fc1e80d97d07",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-baseline-s0",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 437.68606780841947
+        },
+        "status_codes": {
+          "3935674": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "3d50b578-ce53-43d2-815d-3403ccf04527",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/fixed-pool-correctness-v2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29220535.998444203,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 36.2136476226151,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "3d50b578-ce53-43d2-815d-3403ccf04527",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/fixed-pool-correctness-v2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 36.203739531338215
+        },
+        "status_codes": {
+          "3937930": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "e5339200-ed01-4ab7-a02f-6feb2afeff13",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-pool64-s0",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29220886.724752463,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 294.49004366621375,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "e5339200-ed01-4ab7-a02f-6feb2afeff13",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-pool64-s0",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 294.4807321690023
+        },
+        "status_codes": {
+          "3938604": 1
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "945e75ba-86d5-40ec-99c1-6cd771655d22",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/fixed-pool-correctness-v3",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29221265.67246414,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 35.72571678087115,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "945e75ba-86d5-40ec-99c1-6cd771655d22",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/fixed-pool-correctness-v3",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 35.71666740626097
+        },
+        "status_codes": {
+          "3940220": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "4727dcd5-59f0-4958-9f80-001dcf41514a",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-instrumented-s0",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29221902.636253472,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 489.30789364129305,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "4727dcd5-59f0-4958-9f80-001dcf41514a",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-instrumented-s0",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 489.29849706590176
+        },
+        "status_codes": {
+          "3941029": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "d15d6b37-e19c-4aa6-872f-b6d8bee502ca",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-pool-correctness-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29222149.16838437,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": false,
+        "elapsed": 38.45560830831528,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "d15d6b37-e19c-4aa6-872f-b6d8bee502ca",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-pool-correctness-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 38.44576543197036
+        },
+        "status_codes": {
+          "3944258": 1
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "a58cde1f-d61c-46ff-8f9e-c6b1e4d027a6",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-pool-native-correctness-v1",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29222256.40496572,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 47.76881493628025,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "a58cde1f-d61c-46ff-8f9e-c6b1e4d027a6",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-pool-native-correctness-v1",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 47.75939014554024
+        },
+        "status_codes": {
+          "3944852": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "2ae548cd-1b73-488b-9a0b-7ccd596a6e7b",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-native64-s0",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29222708.32404004,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 378.80705854296684,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "2ae548cd-1b73-488b-9a0b-7ccd596a6e7b",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-native64-s0",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 378.7981505766511
+        },
+        "status_codes": {
+          "3945378": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "d48b6021-31e7-432b-ab8f-9ecfb81eef51",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-pool-native-correctness-v2",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29222969.245521042,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 48.45641566067934,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "d48b6021-31e7-432b-ab8f-9ecfb81eef51",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-pool-native-correctness-v2",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 48.4467119500041
+        },
+        "status_codes": {
+          "3948254": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "b8d06ed2-c6eb-4a56-9427-2d43bfbbc9a5",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-native64-s100",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29223504.645708147,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 420.7616876065731,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "b8d06ed2-c6eb-4a56-9427-2d43bfbbc9a5",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-native64-s100",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 420.7529482617974
+        },
+        "status_codes": {
+          "3949086": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "6416d276-1f04-4075-9b04-7c7259b81ea8",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-baseline-s100",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29224023.70657587,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 517.3328434042633,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "6416d276-1f04-4075-9b04-7c7259b81ea8",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-baseline-s100",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 517.3243467770517
+        },
+        "status_codes": {
+          "3950404": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "52a27e35-ee71-4a03-b1e1-f45fbbcf144c",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-baseline-s200",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29224407.07333919,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 381.6341233700514,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "52a27e35-ee71-4a03-b1e1-f45fbbcf144c",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/direct-baseline-s200",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 381.6246858164668
+        },
+        "status_codes": {
+          "3952684": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "9086a06a-843d-4a21-8215-990e576c9fe8",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-native64-s200",
+      "ledger_status": "held",
+      "charged_seconds": 1800,
+      "terminal": {
+        "event": "terminal",
+        "monotonic": 29224741.939424627,
+        "reason": "root_exit",
+        "clean": true,
+        "normal": true,
+        "elapsed": 333.1194323450327,
+        "full_reservation_retained": true,
+        "reservation": {
+          "id": "9086a06a-843d-4a21-8215-990e576c9fe8",
+          "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/raw/masked-native64-s200",
+          "reserved_seconds": 1800,
+          "charged_seconds": 1800,
+          "status": "held",
+          "elapsed_seconds": 333.1101843006909
+        },
+        "status_codes": {
+          "3953896": 0
+        }
+      },
+      "error": null
+    }
+  ]
+}

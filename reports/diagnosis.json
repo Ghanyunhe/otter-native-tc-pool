@@ -1,0 +1,261 @@
+{
+  "status": "complete",
+  "successful_run": "raw/diagnosis-final-v1",
+  "failed_profiler_run": "raw/measure-profile-01",
+  "preserved_failures": [
+    "raw/measure-profile-01",
+    "raw/measure-events-v2"
+  ],
+  "evidence_sha256": {
+    "raw/diagnosis-final-v1/probe-results.json": "9d9101896b3e09f8bbadfbf1311114f6a0a8a6bee62908473da23f52f3b9cbe4",
+    "raw/diagnosis-final-v1/guard.jsonl": "d033e4b0b7dcc9ccb0fb6b0a7a9d25e66134c8f696bf8281b92db49bd81686c9",
+    "raw/diagnosis-final-v1/observer-terminal.json": "172021c788b7f122f484189b53df1065a8fbdb060e6aea36f755ea428f9177e2",
+    "raw/diagnosis-final-v1/resource-summary.json": "d1470f24c639709910d8dec837b36239e6dfeee2e7447e5ea67380d75b65b4d0",
+    "raw/diagnosis-final-v1/source-manifest.json": "42fc0e257c77debfe434b6f17235ef3ca25062d017dc0d69c0810302987e95c1",
+    "raw/diagnosis-final-v1/source-manifest-after.json": "42fc0e257c77debfe434b6f17235ef3ca25062d017dc0d69c0810302987e95c1",
+    "raw/diagnosis-final-v1/input-manifest.json": "65422519c5ab2cc69ccf396bfaa3164aa274920b54a2c0b0ecbac95391ca1acd",
+    "raw/diagnosis-final-v1/input-manifest-after.json": "65422519c5ab2cc69ccf396bfaa3164aa274920b54a2c0b0ecbac95391ca1acd",
+    "raw/diagnosis-final-v1/cuda-device.json": "bbfa0c1ba3ed95c3ab757192d4f04b894c81152b0406fec8a8fb941f8f667f56",
+    "../native_batch_continuous_20261128/raw/multi-sequential-r1/worker/repeat-1/result.json": "4b4e933675c390dc26d70c714c59b86edc4142a65b8ff2ce101acbc94960b8c3",
+    "reports/numerical-contract.json": "5eeb6f7caab3f5ea74f70088e62ab281a08bd2a2d03ff65d85261298725b8cde",
+    "scripts/verify_delivery.py": "cdb7890a3cb81cf97ca04da4295d99e64bb60624d2fee6ae153abcde2dd25002",
+    "scripts/probe_contract.py": "45b418e4ac32f05073e38d6b5428c61bbf9e6518143cb07ca0de3b71f9ef357c",
+    "raw/measure-profile-01/guard.jsonl": "cd05e44120862a7b0585de3567e55901c9d45bf162f751a6885afa54145ec201",
+    "raw/measure-profile-01/stderr.log": "8b5e9d0270d3fe73ae54d703e09552d4b9527b24a4bf893ade2fd6e619f72ba4",
+    "raw/measure-events-v2/guard.jsonl": "f8f93ab314ecbc743986eaed1be36a576b5b16f6dd67c8dd9bb132cb6e355de0",
+    "raw/measure-events-v2/stderr.log": "f96a31d44f4740653d43c202310f1362704b85fed1a757f51f621386491e9b61"
+  },
+  "baseline_result": "../native_batch_continuous_20261128/raw/multi-sequential-r1/worker/repeat-1/result.json",
+  "baseline": {
+    "seconds": 434.8231528289616,
+    "events": 920815,
+    "path_count": 64,
+    "migrations": 64,
+    "graph_replays": 75085,
+    "actual_native_replay_batches": {
+      "16": 28802,
+      "15": 6470,
+      "14": 5647,
+      "13": 1770,
+      "12": 1492,
+      "11": 1224,
+      "10": 1299,
+      "9": 2726,
+      "8": 3282,
+      "7": 2261,
+      "6": 2055,
+      "5": 2689,
+      "4": 5989,
+      "3": 5139,
+      "2": 4240
+    },
+    "single_remaining_frozen_a_steps": 76221,
+    "timings": {
+      "prefill": 16.744376379996538,
+      "decode_host_enqueue": 27.08998279646039,
+      "sampling": 58.34274910017848,
+      "host_control_and_token_wait": 324.980353012681,
+      "cpu_simulator": 23.079629436135292,
+      "cpu_state": 4.605577260255814,
+      "final_observation": 2.1338628195226192
+    }
+  },
+  "profiles": [
+    {
+      "context": 128,
+      "batch": 16,
+      "plain_ms": 2.5704450607299805,
+      "instrumented_ms": 3.511418104171753,
+      "overhead_ms": 0.9409730434417725,
+      "overhead_ratio": 0.3660739759886351,
+      "category_medians_ms": {
+        "attention": 0.5475040003657341,
+        "compression": 0.1176640004850924,
+        "ffn": 0.5943840034306049,
+        "other_and_event_overhead": 1.1055999929085374,
+        "out": 0.23644800018519163,
+        "qkv": 0.42574400268495083,
+        "total": 3.481216073036194,
+        "vocabulary": 0.054336000233888626,
+        "w2": 0.400415999814868
+      }
+    },
+    {
+      "context": 128,
+      "batch": 8,
+      "plain_ms": 2.0200889110565186,
+      "instrumented_ms": 2.9492568969726562,
+      "overhead_ms": 0.9291679859161377,
+      "overhead_ratio": 0.45996390596004866,
+      "category_medians_ms": {
+        "attention": 0.528464000672102,
+        "compression": 0.11233599879778922,
+        "ffn": 0.3826080011203885,
+        "other_and_event_overhead": 1.0737920482642949,
+        "out": 0.19033600110560656,
+        "qkv": 0.3029119996353984,
+        "total": 2.926703929901123,
+        "vocabulary": 0.05238400027155876,
+        "w2": 0.2827040022239089
+      }
+    },
+    {
+      "context": 128,
+      "batch": 4,
+      "plain_ms": 1.737615942955017,
+      "instrumented_ms": 2.690629005432129,
+      "overhead_ms": 0.9530130624771118,
+      "overhead_ratio": 0.5484601279937629,
+      "category_medians_ms": {
+        "attention": 0.5266559980809689,
+        "compression": 0.11366399913094938,
+        "ffn": 0.27369599789381027,
+        "other_and_event_overhead": 1.062320043798536,
+        "out": 0.16321600135415792,
+        "qkv": 0.24670400097966194,
+        "total": 2.667888045310974,
+        "vocabulary": 0.051231998950242996,
+        "w2": 0.23003200022503734
+      }
+    },
+    {
+      "context": 128,
+      "batch": 1,
+      "plain_ms": 0.7269480228424072,
+      "instrumented_ms": 1.607725977897644,
+      "overhead_ms": 0.8807779550552368,
+      "overhead_ratio": 1.2116106342945208,
+      "category_medians_ms": {
+        "attention": 0.35395200084894896,
+        "compression": 0.05574400001205504,
+        "ffn": 0.018640000373125076,
+        "mix_out": 0.17310400027781725,
+        "norm": 0.017424000427126884,
+        "norm_qkv": 0.21385600045323372,
+        "other_and_event_overhead": 0.31977602757979184,
+        "qkv": 0.014063999988138676,
+        "residual_norm_ffn": 0.2898559980094433,
+        "total": 1.5146080255508423,
+        "vocabulary": 0.05523199960589409
+      }
+    },
+    {
+      "context": 4096,
+      "batch": 16,
+      "plain_ms": 3.154613971710205,
+      "instrumented_ms": 4.099029064178467,
+      "overhead_ms": 0.9444150924682617,
+      "overhead_ratio": 0.2993758034857963,
+      "category_medians_ms": {
+        "attention": 1.1420639976859093,
+        "compression": 0.11705600004643202,
+        "ffn": 0.5947840008884668,
+        "other_and_event_overhead": 1.1038078784476966,
+        "out": 0.23556799860671163,
+        "qkv": 0.4268480008468032,
+        "total": 4.0772318840026855,
+        "vocabulary": 0.05443200096487999,
+        "w2": 0.4019520003348589
+      }
+    },
+    {
+      "context": 4096,
+      "batch": 8,
+      "plain_ms": 2.5878078937530518,
+      "instrumented_ms": 3.530355930328369,
+      "overhead_ms": 0.9425480365753174,
+      "overhead_ratio": 0.3642264322829454,
+      "category_medians_ms": {
+        "attention": 1.1014560088515282,
+        "compression": 0.11441599950194359,
+        "ffn": 0.3848480014130473,
+        "other_and_event_overhead": 1.0755679800640792,
+        "out": 0.1916479989886284,
+        "qkv": 0.3033280009403825,
+        "total": 3.5091999769210815,
+        "vocabulary": 0.052639998495578766,
+        "w2": 0.2852160008624196
+      }
+    },
+    {
+      "context": 4096,
+      "batch": 4,
+      "plain_ms": 2.3034439086914062,
+      "instrumented_ms": 3.239166021347046,
+      "overhead_ms": 0.9357221126556396,
+      "overhead_ratio": 0.40622743585157517,
+      "category_medians_ms": {
+        "attention": 1.0920000076293945,
+        "compression": 0.11363199958577752,
+        "ffn": 0.27353600040078163,
+        "other_and_event_overhead": 1.061807991238311,
+        "out": 0.1627840008586645,
+        "qkv": 0.2341919974423945,
+        "total": 3.2170560359954834,
+        "vocabulary": 0.0517599992454052,
+        "w2": 0.2269439995288849
+      }
+    },
+    {
+      "context": 4096,
+      "batch": 1,
+      "plain_ms": 0.9213299751281738,
+      "instrumented_ms": 1.7862190008163452,
+      "overhead_ms": 0.8648890256881714,
+      "overhead_ratio": 0.9387397013408247,
+      "category_medians_ms": {
+        "attention": 0.5348799964413047,
+        "compression": 0.0561920003965497,
+        "ffn": 0.01860800012946129,
+        "mix_out": 0.17491200054064393,
+        "norm": 0.015679999720305204,
+        "norm_qkv": 0.21443199971690774,
+        "other_and_event_overhead": 0.3203039749059826,
+        "qkv": 0.015039999969303608,
+        "residual_norm_ffn": 0.29244800098240376,
+        "total": 1.6985120177268982,
+        "vocabulary": 0.055904000997543335
+      }
+    }
+  ],
+  "numerical_contract": "reports/numerical-contract.json",
+  "ranking": [
+    {
+      "rank": 1,
+      "candidate": "BF16 Tensor Core batch linear projections and FFN",
+      "evidence": "Native B16 qkv/out/ffn/w2 are independently row-dispatched. Graph intervals identify substantial linear work; B16 per-step decode is far slower than the optimized B1 path. Standard BF16 batch reference gives a pre-candidate numerical envelope.",
+      "expectation": "Test F.linear or Triton dot for batches>=2, retaining frozen B1. No quantified total speedup until full runs; long-context attention and event overhead limit attribution."
+    },
+    {
+      "rank": 2,
+      "candidate": "Restore sampling fast-path eligibility at dispatch boundary",
+      "evidence": "Instance _sample wrapper disables inner fast epilogue even though outer sampler Graph survives. Plain and repaired tokens/RNG match; three CUDA streams remain isolated under reordered and extra draws.",
+      "expectation": "Include corrected instrumentation control in full comparisons; do not attribute its gain to Tensor Core kernels."
+    },
+    {
+      "rank": 3,
+      "candidate": "Larger persistent pool to reduce long B1 tail, after batch kernels improve",
+      "evidence": "Baseline has 76221 frozen B1 steps versus 75085 native batch replays, and only 64 cache migrations. A fixed pool may improve scheduling occupancy; eliminating migration alone has limited opportunity.",
+      "expectation": "Bounded B32/B64 screening; current small-batch native latency and heterogeneous contexts may erase gains. Do not implement async or larger pool without measured benefit."
+    },
+    {
+      "rank": 4,
+      "candidate": "CPU pipeline or token transfer overlap",
+      "evidence": "Baseline host_control_and_token_wait is 324.98s but includes GPU waiting; simulator/state CPU intervals overlap that bucket. Short CPU book measurements exclude device wait.",
+      "expectation": "No CPU-bound claim or mandatory async rewrite. Only revisit after linear and sampling full-task measurements."
+    }
+  ],
+  "limitations": [
+    "Controlled B16/B8/B4/B1 windows are not an observed shrinking schedule. Actual complete-task batch frequencies are separately included.",
+    "Contexts 128/4096 do not cover every production context up to 16384; extrapolations are screening evidence only.",
+    "External event nodes perturb Graph scheduling substantially. Category intervals include event overhead and are not exact production kernel sums. Raw paired controls expose that overhead; category medians must not be added as a total.",
+    "Eager event attribution includes host launch gaps and is excluded from candidate ranking.",
+    "Historical complete baseline has one measured run. 434.82s is not a new repeated baseline or a demonstrated speedup.",
+    "Full-model calibration uses standard BF16 projections plus shared attention/prefill; it is not an FP32 whole-model oracle or business-equivalence proof.",
+    "Profiler signal11 traces remain exploratory; failure evidence is retained. A later calibration reporting shape error also failed closed and was fixed with a broadcast/worst-row regression.",
+    "No Tensor Core candidate, fixed pool, repeated full-task speedup or IC/RankIC acceptance is claimed by this diagnosis."
+  ],
+  "remaining": [],
+  "next_stage": "tensorcore",
+  "overall_project_complete": false
+}

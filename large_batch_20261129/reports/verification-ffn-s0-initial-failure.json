@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "command": "verify_stage.py --correctness correctness-ffn-v1 --full full-ffn-s0",
+  "error": "ValueError: frozen build dependency changed",
+  "diagnosis": "Frozen original qkv.cu omitted from source manifest. Generated qkv_masked.cu, binary and build receipt were sealed in both source/input manifests; current parent hash matches sealed receipt. No raw evidence altered. Launcher corrected for future runs; historical reconciliation pending independent review."
+}

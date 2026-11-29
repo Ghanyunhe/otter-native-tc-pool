@@ -1,0 +1,12 @@
+diagnosis verified: 24 windows, 8 Graph profiles, independent CUDA RNG and 512 teacher steps; no speedup claim
+Tensor Core stage verified: 1536 teacher steps, 21 operator cases, cache/B1 boundaries and one complete four-security pair; final acceptance pending
+pool verified: 1536 teacher steps, lifecycle/RNG isolation and full64-path smoke
+direct delivery verified: complete repeated comparisons and original IC/RankIC with seed noise
+----------------------------------------------------------------------
+Ran 82 tests in 0.800s
+
+OK
+{"status": "complete_smoke_evaluation", "output": "/tmp/tmpoxnj8fnp/report.json", "stock_days": 3, "horizons": [300000, 1800000]}
+{"status": "complete_smoke_evaluation", "output": "/tmp/tmph1u9c0_q/report.json", "stock_days": 3, "horizons": [300000, 1800000]}
+{"status": "complete_smoke_evaluation", "output": "/tmp/tmpr2kd2rph/report.json", "stock_days": 3, "horizons": [300000, 1800000]}
+{"status": "complete_smoke_evaluation", "output": "/tmp/tmpr2kd2rph/reversed.json", "stock_days": 3, "horizons": [300000, 1800000]}

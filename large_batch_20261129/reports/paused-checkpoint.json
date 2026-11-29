@@ -1,0 +1,68 @@
+{
+  "status": "paused_by_user",
+  "profile": "wide-ffn",
+  "default_changed": false,
+  "implemented": [
+    "B32/B64 weight-sharing output head",
+    "B1-B64 single-grid attention",
+    "opt-in B32/B64 Tensor Core FFN; other projection ablations retained"
+  ],
+  "complete_pair": {
+    "baseline_seconds": 327.69905142113566,
+    "candidate_seconds": 315.06675032153726,
+    "baseline_events": 920815,
+    "candidate_events": 1008933,
+    "latency_reduction": 0.03854848234932562,
+    "throughput_improvement": 0.13962653424942295,
+    "event_count_change": 0.09569566090908599
+  },
+  "verified": {
+    "primitives": 51,
+    "selected_fixed_work_steps": 768,
+    "correctness_steps": 1536,
+    "lifecycle_checks": 17,
+    "cpu_tests": 21
+  },
+  "evidence": [
+    "reports/verification-ffn-s0.json",
+    "reports/replay-summary.json",
+    "reports/ic-s0.json",
+    "reports/cpu-tests-final.log"
+  ],
+  "provenance_qualification": "Seed-0 pair omitted original QKV parent source from launch manifest. Executed binary, generated source and build receipt sealed; narrow independently reviewed reconciliation passed. Future launcher now seals parent too.",
+  "cancelled_run": "raw/full-ffn-s100",
+  "cancelled_terminal": {
+    "event": "terminal",
+    "monotonic": 29231449.984689552,
+    "reason": "owner_exit",
+    "clean": true,
+    "normal": false,
+    "elapsed": 225.8258131891489,
+    "full_reservation_retained": true,
+    "reservation": {
+      "id": "2ab98598-75be-4fba-b60e-0859b2c95a74",
+      "label": "/hanv/hyh/projects/otterv2_migration_20261125/native_tc_pool_20261129/large_batch_20261129/raw/full-ffn-s100",
+      "reserved_seconds": 1800,
+      "charged_seconds": 1800,
+      "status": "held",
+      "elapsed_seconds": 225.8105934113264
+    },
+    "status_codes": {
+      "3972379": -9,
+      "3972380": -9,
+      "3972381": -9,
+      "3972384": -9
+    }
+  },
+  "pending": [
+    "Two additional interleaved complete pairs",
+    "Original IC/noise evaluation for those pairs",
+    "Aggregate verification/report after repetitions"
+  ],
+  "resume_note": "Do not overwrite cancelled full-ffn-s100. Use a fresh key such as full-ffn-s100-v2 and update evaluation/summary run mapping. No additional GPU experiments authorized to resume until user resumes.",
+  "limitations": [
+    "Single complete comparison only; no stable end-to-end speedup or prediction-equivalence claim.",
+    "IC cohort is four securities on one day.",
+    "All-operator TC failed sparse numerical gate; not selected."
+  ]
+}

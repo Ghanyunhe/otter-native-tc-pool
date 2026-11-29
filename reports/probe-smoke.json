@@ -1,0 +1,31 @@
+{
+  "status": "guarded_smoke_verified",
+  "raw": "raw/probe-smoke-v1",
+  "verification_step": "39aaa532-f6a3-4034-b33d-d3064beb04ec",
+  "gpu_windows": 24,
+  "contexts": [
+    128,
+    4096
+  ],
+  "batches": [
+    16,
+    8,
+    4,
+    1
+  ],
+  "steps_per_window": 32,
+  "repeats_per_case": 3,
+  "sampler_result": "Original wrapper rejects exact fast path; repaired and plain accept. Old and repaired tokens/CUDA RNG states match plain at both contexts. All three arms retain one outer graph.",
+  "limits": [
+    "Not a complete 30-minute task or acceleration claim.",
+    "Eager CUDA event intervals INCLUDE host launch gaps; do not interpret attention event interval as pure GPU compute or use it to rank Graph bottlenecks.",
+    "BF16/FP32 projection calibration is limited to representative activation/shape, not full logits or teacher-forcing acceptance."
+  ],
+  "next": [
+    "Use this real smoke evidence and working entry; do not rebuild scaffolding or repeat unrelated exploration.",
+    "Measure actual graph kernel execution via bounded CUDA profiler/trace or capture-compatible events; retain any profiler failures and use an alternate bounded approach.",
+    "Complete full-horizon baseline attribution/weights if necessary for end-to-end ranking.",
+    "Freeze practical technical numerical contract from independent reference calibration before Tensor Core candidates; reviewer approval is NOT a prerequisite to implement diagnosis code.",
+    "Add independent --stage diagnose verifier and diagnosis.json/md. Only then proceed to Tensor Core."
+  ]
+}

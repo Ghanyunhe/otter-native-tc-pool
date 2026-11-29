@@ -1,0 +1,26 @@
+test_64_rows_are_packed_without_overrun_or_alias (test_large_attention.AttentionTests.test_64_rows_are_packed_without_overrun_or_alias) ... ok
+test_build_receipt_and_corrupt_binary_rejected (test_large_attention.AttentionTests.test_build_receipt_and_corrupt_binary_rejected) ... ok
+test_host_parameter_failure_stops_before_launch (test_large_attention.AttentionTests.test_host_parameter_failure_stops_before_launch) ... ok
+test_import_does_not_load_torch (test_large_attention.AttentionTests.test_import_does_not_load_torch) ... ok
+test_layout_and_metadata_rejection (test_large_attention.AttentionTests.test_layout_and_metadata_rejection) ... ok
+test_only_parameter_extent_changes (test_large_attention.AttentionTests.test_only_parameter_extent_changes) ... ok
+test_failed_submission_is_not_recorded (test_large_head.HeadTests.test_failed_submission_is_not_recorded) ... ok
+test_import_does_not_initialize_cuda (test_large_head.HeadTests.test_import_does_not_initialize_cuda) ... ok
+test_instances_keep_distinct_output_and_submission_records (test_large_head.HeadTests.test_instances_keep_distinct_output_and_submission_records) ... ok
+test_invalid_grid_or_variant_rejected (test_large_head.HeadTests.test_invalid_grid_or_variant_rejected) ... ok
+test_invalid_layout_and_call_reject_before_submission (test_large_head.HeadTests.test_invalid_layout_and_call_reject_before_submission) ... ok
+test_output_alias_rejected_before_launch (test_large_head.HeadTests.test_output_alias_rejected_before_launch) ... ok
+test_single_launch_covers_full_batch_and_tail_for_each_variant (test_large_head.HeadTests.test_single_launch_covers_full_batch_and_tail_for_each_variant) ... ok
+test_actual_cpu_tensors_never_reach_kernel_or_initialize_cuda (test_large_projections.ProjectionContracts.test_actual_cpu_tensors_never_reach_kernel_or_initialize_cuda) ... ok
+test_all_bounded_variants_support_full_and_partial_row_tiles (test_large_projections.ProjectionContracts.test_all_bounded_variants_support_full_and_partial_row_tiles) ... ok
+test_capacity_rejected_and_hook_not_called_on_kernel_failure (test_large_projections.ProjectionContracts.test_capacity_rejected_and_hook_not_called_on_kernel_failure) ... ok
+test_empty_ablation_restores_without_candidate_dispatch (test_large_projections.ProjectionContracts.test_empty_ablation_restores_without_candidate_dispatch) ... ok
+test_invalid_layout_rejected_before_kernel (test_large_projections.ProjectionContracts.test_invalid_layout_rejected_before_kernel) ... ok
+test_scope_restored_on_kernel_failure_and_nested_exit (test_large_projections.ProjectionContracts.test_scope_restored_on_kernel_failure_and_nested_exit) ... ok
+test_scoped_operation_ablation_and_native_tail (test_large_projections.ProjectionContracts.test_scoped_operation_ablation_and_native_tail) ... ok
+test_unsupported_configuration_never_changes_dispatch (test_large_projections.ProjectionContracts.test_unsupported_configuration_never_changes_dispatch) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.780s
+
+OK

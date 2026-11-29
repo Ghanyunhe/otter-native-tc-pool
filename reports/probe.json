@@ -1,0 +1,26 @@
+{
+  "stage": "probe",
+  "status": "implemented_not_measured",
+  "gpu_execution": false,
+  "commands": [
+    "bash repro.sh --cpu",
+    "bash repro.sh --gpu UNIQUE_KEY"
+  ],
+  "payload": "scripts/payload_diagnosis.py collect KEY short",
+  "metrics": [
+    "Graph CUDA event interval and synchronized wall time; CPU enqueue and synchronization wait separately",
+    "Eager per-category events with matched uninstrumented eager control; not equated to Graph kernel time",
+    "Fixed B16/B8/B4/B1, contexts 128/4096, reference-token teacher windows; synthetic controlled shrinking, not whole-cohort trace",
+    "Actual frozen sampler supports, capture branch, graph existence/replay outputs, paired tokens and CUDA RNG state",
+    "Full-capacity copy bytes/time and real simulator decode/apply time outside GPU timing",
+    "Standard BF16 vs FP32 projection calibration on real activation; not candidate acceptance"
+  ],
+  "tracking": "Independent local read-only observer actually executed via original formal_observer.py proxy; original ResourceSamples obtains host-attributed GPU samples; original guardian checks proxy terminal. No edit to old protocol registry, no remote publish.",
+  "input_integrity": "Content-addressed launch manifest files hash original source/binaries, checkpoint and prepared data; verified in collector and GPU worker and rehashed at collector exit.",
+  "limitations": [
+    "No measurements yet. Stage diagnose must require actual guarded output.",
+    "No full-horizon, statistical-equivalence or acceleration claim.",
+    "Technical calibration specification is not independently approved; actual calibration and frozen gates are required before candidate evaluation."
+  ],
+  "failure_policy": "Any missing payload, observer, invalid mode, source/input mutation, live guard absence, worker error or resource attribution failure prevents successful launch/result."
+}
